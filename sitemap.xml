@@ -9,7 +9,7 @@
     <!-- ==================== MAIN PAGES ==================== -->
     <url>
         <loc>https://smartfloweng.com/</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
         <image:image>
@@ -21,49 +21,49 @@
     
     <url>
         <loc>https://smartfloweng.com/about.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
         <loc>https://smartfloweng.com/services.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
         <loc>https://smartfloweng.com/sectors.html</loc>
-        <lastmod>2026-11-07</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
         <loc>https://smartfloweng.com/who-we-support.html</loc>
-        <lastmod>2026-11-07</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <url>
         <loc>https://smartfloweng.com/capability-statement.html</loc>
-        <lastmod>2026-11-07</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
         <loc>https://smartfloweng.com/certifications.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
         <loc>https://smartfloweng.com/contact.html</loc>
-        <lastmod>2026-11-07</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -71,49 +71,49 @@
     <!-- ==================== BLOG & INSIGHTS ==================== -->
     <url>
         <loc>https://smartfloweng.com/blog.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
         <loc>https://smartfloweng.com/blog/food-and-beverage-automation-solutions.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
         <loc>https://smartfloweng.com/blog/drive-retrofit-services.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
         <loc>https://smartfloweng.com/blog/plc-upgrade-services-modernising-control-systems.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
         <loc>https://smartfloweng.com/blog/automation-health-check-downtime-obsolescence-uk-manufacturing.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
         <loc>https://smartfloweng.com/blog/factory-automation-reliability.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
         <loc>https://smartfloweng.com/blog/industrial-automation-services-uk.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -121,42 +121,42 @@
     <!-- ==================== SERVICE DETAIL PAGES ==================== -->
     <url>
         <loc>https://smartfloweng.com/automation-control.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
         <loc>https://smartfloweng.com/electrical-meica.html</loc>
-        <lastmod>2026-11-07</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
         <loc>https://smartfloweng.com/drives-motion.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
         <loc>https://smartfloweng.com/testing-commissioning.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
         <loc>https://smartfloweng.com/technical-support.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
         <loc>https://smartfloweng.com/kosmek-products.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -164,28 +164,28 @@
     <!-- ==================== SECTOR DETAIL PAGES ==================== -->
     <url>
         <loc>https://smartfloweng.com/manufacturing.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
         <loc>https://smartfloweng.com/packaging.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
         <loc>https://smartfloweng.com/food-beverage.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
         <loc>https://smartfloweng.com/water-wastewater.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
