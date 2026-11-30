@@ -3,39 +3,36 @@
 # SEO, Security & Performance Optimization
 # ============================================
 
-# Enable Rewrite Engine
 RewriteEngine On
-RewriteBase /
 
-# ============================================
-# FORCE HTTPS (UNCOMMENT WHEN SSL IS INSTALLED)
-# ============================================
-# RewriteCond %{HTTPS} off
-# RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+# Redirect direct requests for the homepage file without catching DirectoryIndex.
+RewriteCond %{THE_REQUEST} \s/+index(?:\.html)?(?:[/?\s]) [NC]
+RewriteRule ^index(?:\.html)?/?$ https://smartfloweng.com/ [R=301,L,NC]
 
-# ============================================
-# REDIRECT WWW TO NON-WWW (SEO BEST PRACTICE)
-# ============================================
-RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
-RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
+# The Hostinger installation placeholder has been retired.
+RewriteCond %{THE_REQUEST} \s/+default\.php(?:[/?\s]) [NC]
+RewriteRule ^default\.php/?$ - [G,L,NC]
 
-# ============================================
-# REDIRECT LEGACY PAGES TO PREVENT 404s (SEO)
-# ============================================
-RedirectMatch 301 ^/motion/?$ /drives-motion.html
-RedirectMatch 301 ^/industries-we-serve/?$ /sectors.html
-RedirectMatch 301 ^/engineered-partnership/?$ /about.html
-RedirectMatch 301 ^/l-o-systems/?$ /automation-control.html
+# Legacy URLs with a current equivalent.
+RewriteRule ^motion(?:\.html)?/?$ https://smartfloweng.com/drives-motion.html [R=301,L]
+RewriteRule ^industries-we-serve(?:\.html)?/?$ https://smartfloweng.com/sectors.html [R=301,L]
+RewriteRule ^engineered-partnership(?:\.html)?/?$ https://smartfloweng.com/about.html [R=301,L]
+RewriteRule ^l-o-systems(?:\.html)?/?$ https://smartfloweng.com/automation-control.html [R=301,L]
+RewriteRule ^products-technology(?:\.html)?/?$ https://smartfloweng.com/services.html [R=301,L]
+RewriteRule ^(industrial-automation-services-uk|automation-health-check-downtime-obsolescence-uk-manufacturing)(?:\.html)?/?$ https://smartfloweng.com/blog/$1.html [R=301,L]
+RewriteRule ^blog/?$ https://smartfloweng.com/blog.html [R=301,L]
 
-# Keep previously shared article URLs working after moving posts into /blog/.
-RewriteRule ^(industrial-automation-services-uk|automation-health-check-downtime-obsolescence-uk-manufacturing)(?:\.html)?/?$ /blog/$1.html [R=301,L]
+# Redirect variants of existing pages to their sitemap URLs.
+RewriteCond %{DOCUMENT_ROOT}/$1 -f
+RewriteRule ^([a-z0-9-]+(?:/[a-z0-9-]+)*\.html)/$ https://smartfloweng.com/$1 [R=301,L]
 
-# ============================================
-# REMOVE .HTML EXTENSION FROM URLS
-# ============================================
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteCond %{REQUEST_FILENAME}\.html -f
-RewriteRule ^(.*)$ $1.html [NC,L]
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^([a-z0-9-]+(?:/[a-z0-9-]+)*)/?$ https://smartfloweng.com/$1.html [R=301,L]
+
+# Hostinger enforces HTTPS before these rules run.
+RewriteCond %{HTTP_HOST} ^www\.smartfloweng\.com(?::[0-9]+)?$ [NC]
+RewriteRule ^ https://smartfloweng.com%{REQUEST_URI} [R=301,L,NE]
 
 # ============================================
 # CUSTOM ERROR PAGES
@@ -124,9 +121,3 @@ Options -Indexes
 # SET DEFAULT CHARSET
 # ============================================
 AddDefaultCharset UTF-8
-
-# ============================================
-# REDIRECT TRAILING SLASHES
-# ============================================
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^(.*)/$ /$1 [R=301,L]
