@@ -42,8 +42,8 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         });
         
-        // Close mobile menu when clicking a link (but not dropdown triggers on mobile)
-        const navItems = navLinks.querySelectorAll('a:not(.dropdown-trigger)');
+        // Close the mobile menu when following any navigation link.
+        const navItems = navLinks.querySelectorAll('a');
         navItems.forEach(item => {
             item.addEventListener('click', () => {
                 navLinks.classList.remove('active');
@@ -55,65 +55,33 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
     
-    // ===== MOBILE DROPDOWN TOGGLE (Services & Sectors) =====
-    const dropdowns = document.querySelectorAll('.dropdown');
-    
-    function handleMobileDropdowns() {
-        if (window.innerWidth <= 992) {
-            dropdowns.forEach(dropdown => {
-                const trigger = dropdown.querySelector('.dropdown-trigger');
-                if (trigger) {
-                    // Remove existing event listeners to avoid duplicates
-                    const newTrigger = trigger.cloneNode(true);
-                    trigger.parentNode.replaceChild(newTrigger, trigger);
-                    
-                    newTrigger.addEventListener('click', (e) => {
-                        e.preventDefault();
-                        e.stopPropagation();
-                        
-                        // Close other dropdowns
-                        dropdowns.forEach(d => {
-                            if (d !== dropdown && d.classList.contains('active')) {
-                                d.classList.remove('active');
-                            }
-                        });
-                        
-                        // Toggle current dropdown
-                        dropdown.classList.toggle('active');
-                    });
-                }
-            });
-        } else {
-            // On desktop, ensure no dropdowns are accidentally left active
-            dropdowns.forEach(dropdown => {
-                dropdown.classList.remove('active');
-            });
-        }
+    // ===== MOBILE SUBMENU TOGGLES =====
+    const mobileNav = window.matchMedia('(max-width: 992px)');
+    const dropdownToggles = navLinks?.querySelectorAll('.dropdown-toggle') || [];
+
+    function setDropdownExpanded(toggle, expanded) {
+        toggle.setAttribute('aria-expanded', String(expanded));
+        toggle.closest('.dropdown').classList.toggle('active', expanded);
     }
-    
-    // Initialize mobile dropdown handling
-    handleMobileDropdowns();
-    
-    // Close dropdowns when clicking outside (for mobile)
-    document.addEventListener('click', (e) => {
-        if (window.innerWidth <= 992) {
-            if (!e.target.closest('.dropdown')) {
-                dropdowns.forEach(dropdown => {
-                    dropdown.classList.remove('active');
-                });
-            }
+
+    function closeDropdowns() {
+        dropdownToggles.forEach(toggle => setDropdownExpanded(toggle, false));
+    }
+
+    dropdownToggles.forEach(toggle => {
+        toggle.addEventListener('click', () => {
+            const shouldExpand = toggle.getAttribute('aria-expanded') === 'false';
+            closeDropdowns();
+            setDropdownExpanded(toggle, shouldExpand);
+        });
+    });
+
+    document.addEventListener('click', (event) => {
+        if (mobileNav.matches && !event.target.closest('.dropdown')) {
+            closeDropdowns();
         }
     });
-    
-    // Handle window resize - reset dropdown states
-    window.addEventListener('resize', () => {
-        handleMobileDropdowns();
-        if (window.innerWidth > 992) {
-            dropdowns.forEach(dropdown => {
-                dropdown.classList.remove('active');
-            });
-        }
-    });
+    mobileNav.addEventListener('change', closeDropdowns);
     
     // ===== SMOOTH SCROLL FOR ANCHOR LINKS =====
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {

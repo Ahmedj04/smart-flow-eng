@@ -39,7 +39,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Main CSS -->
-    <link rel="stylesheet" href="css/main.css?v=20261117-hero-badge-v1">
+    <link rel="stylesheet" href="css/main.css?v=20261130-services-menu">
 </head>
 
 <body>
@@ -91,11 +91,16 @@
             <a href="about.html">About Us</a>
 
             <div class="dropdown">
-                <a href="services.html" class="dropdown-trigger">
-                    Services <i class="fas fa-chevron-down"></i>
-                </a>
+                <div class="dropdown-heading">
+                    <a href="services.html" class="dropdown-trigger">
+                        Services <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </a>
+                    <button type="button" class="dropdown-toggle" aria-label="Toggle Services submenu" aria-expanded="false" aria-controls="services-submenu">
+                        <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                </div>
 
-                <div class="dropdown-menu">
+                <div class="dropdown-menu" id="services-submenu">
                     <div class="dropdown-grid">
 
                         <div class="dropdown-column"><div class="dropdown-item">
@@ -722,7 +727,7 @@
         </form>
     </dialog>
     <noscript><p class="container">To request a KOSMEK quote, please enable JavaScript or call Smart Flow Engineering on +44 1234 440 530.</p></noscript>
-    <script src="js/main.js?v=20261107-partner-marquee"></script>
+    <script src="js/main.js?v=20261130-services-navigation"></script>
     <script src="js/kosmek-quote.js?v=20261027-confirmation"></script>
 
 </body>
