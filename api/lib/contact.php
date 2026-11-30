@@ -7,18 +7,20 @@ function services(): array
 {
     return [
         '' => 'General enquiry',
-        'project' => 'Discuss a Project',
+        'project' => 'Project enquiry',
+        'automation' => 'Automation, PLC & Controls',
+        'electrical' => 'Electrical & MEICA Installation',
+        'drives' => 'Drives & Motor Control',
+        'commissioning' => 'Testing & Commissioning',
+        'maintenance' => 'Planned Maintenance & Shutdown Support',
+        'capability' => 'Request a capability statement',
+        'supplier' => 'Supplier or subcontractor enquiry',
+        'other' => 'General enquiry',
+
+        // Accept submissions from older versions of the contact form.
         'engineering-support' => 'Request Engineering Support',
         'upgrade' => 'Discuss an Upgrade',
-        'maintenance' => 'Maintenance & Shutdown Support',
-        'capability' => 'Request Capability Statement',
-        'supplier' => 'Supplier / Subcontract Enquiry',
-        'automation' => 'Automation & Control Systems',
-        'electrical' => 'Electrical & MEICA Installation',
-        'drives' => 'Drives & Motion Control',
-        'commissioning' => 'Testing & Commissioning',
         'support' => 'Technical Support & Maintenance',
-        'other' => 'Other / General Enquiry',
     ];
 }
 
@@ -44,7 +46,7 @@ function validate(array $input): array
     if ($contact['fullName'] === '') $errors['fullName'] = 'Enter your full name.';
     if (!filter_var($contact['email'], FILTER_VALIDATE_EMAIL)) $errors['email'] = 'Enter a valid email address.';
     if ($contact['message'] === '') $errors['message'] = 'Enter your message.';
-    if (!array_key_exists($contact['service'], services())) $errors['service'] = 'Select one of the listed services.';
+    if (!array_key_exists($contact['service'], services())) $errors['service'] = 'Select one of the listed enquiry types.';
     $newsletter = $input['newsletter'] ?? false;
     if (!is_bool($newsletter)) $errors['newsletter'] = 'Please check your updates preference.';
     $contact['newsletter'] = $newsletter === true;

@@ -554,20 +554,20 @@
                         <div class="form-group">
                             <label for="service">Enquiry Type</label>
                             <select id="service" name="service">
-                                <option value="">Please select...</option>
-<option value="project">Discuss a Project</option>
-<option value="engineering-support">Request Engineering Support</option>
-<option value="upgrade">Discuss an Upgrade</option>
-<option value="maintenance">Maintenance &amp; Shutdown Support</option>
-<option value="capability">Request Capability Statement</option>
-<option value="supplier">Supplier / Subcontract Enquiry</option>
-
-                                <option value="automation">Automation & Control Systems</option>
-                                <option value="electrical">Electrical & MEICA Installation</option>
-                                <option value="drives">Drives & Motion Control</option>
-                                <option value="commissioning">Testing & Commissioning</option>
-                                <option value="support">Technical Support & Maintenance</option>
-                                <option value="other">Other / General Enquiry</option>
+                                <option value="">Select an enquiry type</option>
+                                <optgroup label="Engineering enquiries">
+                                    <option value="project">Project enquiry</option>
+                                    <option value="automation">Automation, PLC &amp; Controls</option>
+                                    <option value="electrical">Electrical &amp; MEICA Installation</option>
+                                    <option value="drives">Drives &amp; Motor Control</option>
+                                    <option value="commissioning">Testing &amp; Commissioning</option>
+                                    <option value="maintenance">Planned Maintenance &amp; Shutdown Support</option>
+                                </optgroup>
+                                <optgroup label="Other enquiries">
+                                    <option value="capability">Request a capability statement</option>
+                                    <option value="supplier">Supplier or subcontractor enquiry</option>
+                                    <option value="other">General enquiry</option>
+                                </optgroup>
                             </select>
                         </div>
                         
@@ -759,7 +759,7 @@
     </footer>
 <!-- Main JS -->
 <script src="js/main.js?v=20261130-services-navigation"></script>
-<script src="js/contact.js?v=20261107-enquiries"></script>
+<script src="js/contact.js?v=20261130-enquiry-types"></script>
 
 <!-- Contact Page Specific JS -->
 <script>

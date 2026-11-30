@@ -9,15 +9,18 @@
     const originalLabel = submit.innerHTML;
     let sending = false;
 
-    // Buyer-specific links select a supported route in the existing enquiry field.
+    // Preserve older enquiry links and preselect options from the current list.
     if (typeof window !== 'undefined' && window.location) {
-        const routes = {
-            project: 'project', support: 'engineering-support', upgrade: 'upgrade',
-            maintenance: 'maintenance', capability: 'capability', supplier: 'supplier'
+        const legacyRoutes = {
+            support: 'project',
+            'engineering-support': 'project',
+            upgrade: 'project'
         };
         const route = new URLSearchParams(window.location.search).get('enquiry');
-        if (Object.prototype.hasOwnProperty.call(routes, route)) {
-            form.elements.namedItem('service').value = routes[route];
+        const choice = Object.prototype.hasOwnProperty.call(legacyRoutes, route) ? legacyRoutes[route] : route;
+        const enquiryType = form.elements.namedItem('service');
+        if (choice && Array.from(enquiryType.options).some(option => option.value === choice)) {
+            enquiryType.value = choice;
         }
     }
 
