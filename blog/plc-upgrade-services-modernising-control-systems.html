@@ -356,10 +356,19 @@
                         <p>The migration strategy defines the target platform—such as upgrading legacy hardware to modern Siemens Simatic S7-1500, Rockwell ControlLogix, or Mitsubishi iQ-R series. Simultaneously, legacy serial loops (DH+, Modbus RTU, Profibus) are transitioned to high-speed industrial Ethernet protocols (Profinet, EtherNet/IP, Modbus TCP).</p>
 
                         <h3 id="stage-3-logic-conversion-drive-integration">3. Logic Conversion &amp; Drive Integration</h3>
-                        <p>Software routines are translated into modern IEC 61131-3 compliant programming environments. Coordinated motion systems, variable speed drives, and panel components are updated alongside system integration partners like <a href="https://www.sprint-electric.com" target="_blank" rel="noopener noreferrer">Sprint Electric</a> and <a href="../automation-control.html">KOSMEK</a> to guarantee synchronized motor control. For comprehensive drive assessments and motor retrofits, explore our dedicated <a href="../drives-motion.html">Industrial Drives &amp; Motion</a> capabilities and guide on <a href="drive-retrofit-services.html">drive retrofit services</a>.</p>
+                        <p>Review how the existing PLC exchanges commands, feedback and faults with drives and other equipment. Record which interfaces can be retained and which need to change, then include them in the test plan. If drive compatibility is uncertain, see the guide on <a href="drive-retrofit-services.html">when to retrofit or replace AC and DC drives</a>.</p>
 
                         <h3 id="stage-4-fat-sat-validation">4. Rigorous FAT/SAT Validation &amp; Commissioning</h3>
                         <p>Factory Acceptance Testing (FAT) validates code in an emulation environment prior to installation. Site Acceptance Testing (SAT) and rigorous <a href="../testing-commissioning.html">testing &amp; commissioning</a> then take place during a scheduled plant window, verifying all physical I/O terminations, network handshakes, and safety circuits prior to production restart.</p>
+
+                        <h2 id="plc-migration-checklist">PLC Migration Readiness Checklist</h2>
+                        <p>Before booking the cutover, agree who owns each item and what evidence the site team needs to approve the work.</p>
+                        <ul class="blog-checklist">
+                            <li><strong>Backups:</strong> Confirm the team can access the current PLC and HMI projects, drive settings and relevant drawings. Record the versions and check what is needed to restore them.</li>
+                            <li><strong>I/O and interfaces:</strong> Agree a map of existing and new signals, including field devices, network interfaces and any safety-related items that need separate validation.</li>
+                            <li><strong>Acceptance criteria:</strong> Document what factory and site tests must demonstrate, who signs them off, and which unresolved issues prevent handover.</li>
+                            <li><strong>Cutover and rollback:</strong> Agree the outage window, the decision point for stopping the cutover, the person authorised to make that call and how the site can recover if acceptance criteria are missed.</li>
+                        </ul>
 
                         <h2 id="sector-specific-benefits">Sector-Specific Benefits of Control Modernisation</h2>
                         <p>PLC upgrades provide measurable performance advantages across distinct manufacturing and process environments:</p>
@@ -404,6 +413,7 @@
                                 <li><a href="#hidden-risks-obsolete-control-systems">Hidden risks of obsolete PLCs</a></li>
                                 <li><a href="#brownfield-retrofits-vs-replacement">Brownfield retrofits vs line replacement</a></li>
                                 <li><a href="#stages-of-plc-upgrade">Critical upgrade stages</a></li>
+                                <li><a href="#plc-migration-checklist">Migration readiness checklist</a></li>
                                 <li><a href="#sector-specific-benefits">Sector-specific benefits</a></li>
                                 <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
                             </ul>

@@ -32,7 +32,7 @@
   "image": "https://smartfloweng.com/assets/images/Blog/automation-health-check-uk-manufacturing.png",
   "description": "Learn how an industrial automation obsolescence audit identifies at-risk PLCs, HMIs, and motor drives before discontinued spares halt UK factory production.",
   "datePublished": "2026-10-05",
-  "dateModified": "2026-11-29",
+  "dateModified": "2026-11-30",
   "author": {
     "@type": "Organization",
     "name": "Smart Flow Engineering",
@@ -202,7 +202,7 @@
                     <h1>Automation Obsolescence Audits &amp; Risk Assessment for UK Manufacturing</h1>
                     <p class="blog-lead">A practical guide to evaluating at-risk control systems, obsolete drive hardware, and spares availability before component failures halt production.</p>
                     <div class="blog-meta">
-                        <span><i class="fas fa-calendar-check" aria-hidden="true"></i> <time datetime="2026-11-29">Updated: 29 November 2026</time></span>
+                        <span><i class="fas fa-calendar-check" aria-hidden="true"></i> <time datetime="2026-11-30">Updated: 30 November 2026</time></span>
                         <span><i class="fas fa-user"></i> Smart Flow Engineering</span>
                         <span><i class="fas fa-clock"></i> 9 min read</span>
                     </div>
@@ -311,20 +311,48 @@
 
                         <p>This approach helps separate urgent risks from longer-term improvements. It also allows maintenance and capital expenditure to be planned around the operational importance of each asset.</p>
 
-                        <h2>Why preventive maintenance matters in UK manufacturing</h2>
-                        <p>Maintenance is not only a productivity issue. The UK Health and Safety Executive states that work equipment must be maintained in an efficient state, in efficient working order and in good repair under PUWER Regulation 5. HSE guidance also discusses planned preventive and condition-based maintenance as approaches for managing equipment risks.</p>
-
-                        <p>Read the <a href="https://www.hse.gov.uk/pubns/priced/l22.pdf" target="_blank" rel="noopener noreferrer">HSE Approved Code of Practice and guidance for PUWER</a> for the relevant maintenance guidance.</p>
-
-                        <p>For manufacturers, this reinforces an important principle: maintenance should be planned around the condition, use and risk of the equipment. HSE guidance notes that maintenance frequency should take account of factors such as intensity of use, operating environment, variety of operations and risk from failure.</p>
-
-                        <h3>From reactive maintenance to planned intervention</h3>
-                        <p>A health check provides the information needed to move from a purely reactive model towards targeted maintenance. Instead of treating every asset equally, a manufacturer can focus engineering time on equipment where deterioration or failure would have the greatest operational consequence.</p>
-
-                        <p>Our <a href="../technical-support.html">preventive maintenance and technical support</a> services are designed around this principle, including electrical inspections, drive checks, panel inspections, fault investigation, PLC backups and shutdown support.</p>
+                        <h2 id="example-obsolescence-risk-register">Example Automation Obsolescence Risk Register</h2>
+                        <p>Record what a failure would interrupt, whether the vendor still supports the exact model, and how the team could recover. These illustrative entries show how the available recovery options affect which action comes first.</p>
+                        <div class="blog-table-wrap" role="region" aria-labelledby="example-obsolescence-risk-register" tabindex="0">
+                            <table class="blog-table">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Asset</th>
+                                        <th scope="col">Production impact</th>
+                                        <th scope="col">Vendor support</th>
+                                        <th scope="col">Spare or recovery option</th>
+                                        <th scope="col">Next action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <th scope="row">Main line PLC</th>
+                                        <td>Stops the whole line</td>
+                                        <td>Ended</td>
+                                        <td>Spare held on site, but the restore procedure is untested</td>
+                                        <td>Verify the backup and restoration plan, then scope a migration.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Conveyor drive</th>
+                                        <td>Stops one line section</td>
+                                        <td>Replacement model available</td>
+                                        <td>Replacement requires a compatibility check</td>
+                                        <td>Confirm compatibility and lead time before choosing whether to hold a spare.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Operator display</th>
+                                        <td>Reduces visibility on an auxiliary station</td>
+                                        <td>Still supported</td>
+                                        <td>Project files are available and a spare has been verified</td>
+                                        <td>Keep the backup current and record when to review support again.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p>Give each action an owner and review date. For recurring inspections, backups and fault tracking, use the <a href="factory-automation-reliability.html#preventive-maintenance-checklist">preventive maintenance checklist</a>.</p>
 
                         <h2>What should a manufacturing automation health check include?</h2>
-                        <p>The exact scope should reflect the plant and its critical processes, but a useful <strong>automation health check UK</strong> programme can include:</p>
+                        <p>Adapt the scope to the plant and its critical processes. A typical automation health check covers:</p>
 
                         <ol>
                             <li><strong>Asset identification:</strong> record critical automation, electrical and control assets.</li>
