@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <title>Pumping Station Controls Upgrade Checklist | Smart Flow</title>
+    <meta name="description" content="Plan a pumping station controls upgrade with a UK checklist for panel scope, SCADA and telemetry, changeover, commissioning and handover.">
+    <meta name="author" content="Smart Flow Engineering Ltd">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://smartfloweng.com/blog/pumping-station-controls-upgrade.html">
+    <meta property="og:title" content="How to Plan a Pumping Station Controls Upgrade">
+    <meta property="og:description" content="Plan a pumping station controls upgrade with a UK checklist for panel scope, SCADA and telemetry, changeover, commissioning and handover.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://smartfloweng.com/blog/pumping-station-controls-upgrade.html">
+    <meta property="og:site_name" content="Smart Flow Engineering">
+    <meta property="og:image" content="https://smartfloweng.com/assets/images/SectorPhotos/water.jpg">
+    <meta property="og:image:alt" content="Aerial view of tanks and process equipment at a wastewater treatment works">
+    <meta property="article:published_time" content="2026-12-04">
+    <meta property="article:modified_time" content="2026-12-04">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to Plan a Pumping Station Controls Upgrade">
+    <meta name="twitter:description" content="Plan a pumping station controls upgrade with a UK checklist for panel scope, SCADA and telemetry, changeover, commissioning and handover.">
+    <meta name="twitter:image" content="https://smartfloweng.com/assets/images/SectorPhotos/water.jpg">
+    <link rel="icon" type="image/x-icon" href="../assets/images/Logo/logo.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/Logo/logo.png">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/main.css?v=20261204-blog-service-cards">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How to Plan a Pumping Station Controls Upgrade",
+  "description": "Plan a pumping station controls upgrade with a UK checklist for panel scope, SCADA and telemetry, changeover, commissioning and handover.",
+  "keywords": [
+    "pumping station controls upgrade",
+    "pumping station control panel upgrade",
+    "pumping station telemetry and SCADA"
+  ],
+  "image": "https://smartfloweng.com/assets/images/SectorPhotos/water.jpg",
+  "url": "https://smartfloweng.com/blog/pumping-station-controls-upgrade.html",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "author": {
+    "@type": "Organization",
+    "name": "Smart Flow Engineering",
+    "url": "https://smartfloweng.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Smart Flow Engineering",
+    "url": "https://smartfloweng.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://smartfloweng.com/assets/images/Logo/logo.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://smartfloweng.com/blog/pumping-station-controls-upgrade.html"
+  },
+  "articleSection": "Water & Wastewater",
+  "inLanguage": "en-GB"
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://smartfloweng.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://smartfloweng.com/blog.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Plan a Pumping Station Controls Upgrade",
+      "item": "https://smartfloweng.com/blog/pumping-station-controls-upgrade.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can you upgrade pumping station controls without replacing the pumps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often, yes. The survey should confirm whether the existing pumps, motors and instruments are serviceable and compatible with the proposed controls. Ask the designer to record which equipment will be retained, any limits on its use and how it will be tested."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a telemetry upgrade be scoped separately from a control panel replacement?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, where the existing panel can reliably provide the required signals and the asset owner approves the interface. Ask the supplier to state what will change locally, what will change in the remote monitoring system and who will prove the link end to end."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a pumping station stay in service during a controls upgrade?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That depends on the site, available pumping capacity and the amount of work needed. Before fixing a programme, ask the operator and contractor to agree what must stay available, how continuity will be managed and what would trigger a pause or a return to the previous arrangement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between FAT and SAT for a pumping station upgrade?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Factory acceptance testing checks the assembled panel and agreed control sequences before installation, often with simulated inputs. Site acceptance testing checks the installed equipment with the actual instruments, pumps and remote monitoring system before handover."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What documents should the contractor hand over after commissioning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Agree the deliverables in the brief. Typical items include as-built drawings, the updated alarm and telemetry point lists, software backups, test records and operating instructions. Ask for named owners and dates for any outstanding items."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+
+<body>
+    <div class="whatsappwidget">
+        <!-- Optional greeting tooltip (auto-hides after 5 seconds) -->
+        <div class="whatsapptooltip" id="whatsappTooltip">
+            <svg fill="currentColor" viewbox="0 0 24 24">
+                <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z">
+                </path>
+            </svg>
+            Need help? Chat with us!
+        </div>
+        <!-- WhatsApp Link with your SVG icon -->
+        <a class="fabwa"
+            href="https://api.whatsapp.com/send?phone=447900138906&amp;text=Hello%20Smart%20Flow%20Engineering%2C%20I%27d%20like%20to%20know%20more%20about%20your%20services."
+            rel="noopener noreferrer" target="_blank">
+            <svg fill="currentColor" viewbox="0 0 24 24">
+                <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z">
+                </path>
+            </svg>
+        </a>
+    </div>
+    
+    <div class="top-bar">
+        <div class="marquee">
+            <span><i class="fas fa-medal"></i> Achilles BuildingConfidence Registered | ID: 00272549</span>
+            <span><i class="fas fa-shield-alt"></i> SafeContractor Approved | Certificate: OG5455</span>
+            <span><i class="fas fa-phone-alt"></i> +44-1234 440 530 | sales@smartfloweng.com</span>
+            <span><i class="fas fa-medal"></i> Achilles BuildingConfidence Registered | ID: 00272549</span>
+            <span><i class="fas fa-shield-alt"></i> SafeContractor Approved | Certificate: OG5455</span>
+            <span><i class="fas fa-phone-alt"></i> +44-1234 440 530 | sales@smartfloweng.com</span>
+        </div>
+    </div>
+    
+    <nav>
+        <div class="container nav-flex">
+            <a href="/" class="logo">
+                <div class="logo-text">
+                    <img src="../assets/images/Logo/logo.png" alt="Smart Flow Engineering">
+                </div>
+            </a>
+
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="../about.html">About Us</a>
+
+                <div class="dropdown">
+                    <div class="dropdown-heading">
+                        <a href="../services.html" class="dropdown-trigger">
+                            Services <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <button type="button" class="dropdown-toggle" aria-label="Toggle Services submenu" aria-expanded="false" aria-controls="services-submenu">
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                    </div>
+
+                    <div class="dropdown-menu" id="services-submenu">
+                        <div class="dropdown-grid">
+
+                            <div class="dropdown-column"><div class="dropdown-item">
+                                    <i class="fas fa-bolt"></i>
+                                    <div>
+                                        <a href="../electrical-meica.html">Electrical Systems</a>
+                                        <span>Panel Wiring &amp; Site Distribution</span>
+                                    </div>
+                                </div>
+                                <div class="dropdown-item">
+                                    <i class="fas fa-sliders-h"></i>
+                                    <div>
+                                        <a href="../drives-motion.html">Industrial Drives</a>
+                                        <span>AC/DC Drive Assessment &amp; Retrofits</span>
+                                    </div>
+                                </div>
+
+                                <div class="dropdown-item">
+                                    <i class="fas fa-microchip"></i>
+                                    <div>
+                                        <a href="../automation-control.html">Controls &amp; PLCs</a>
+                                        <span>PLC, HMI &amp; Control Architecture</span>
+                                    </div>
+                                </div>
+
+                                
+                            </div>
+
+                            <div class="dropdown-column">
+                                <div class="dropdown-item">
+                                    <i class="fas fa-clipboard-check"></i>
+                                    <div>
+                                        <a href="../testing-commissioning.html">Testing &amp; Commissioning</a>
+                                        <span>I/O Checks, Start-up &amp; Handover</span>
+                                    </div>
+                                </div>
+
+                                <div class="dropdown-item">
+                                    <i class="fas fa-headset"></i>
+                                    <div>
+                                        <a href="../technical-support.html">Preventive Maintenance</a>
+                                        <span>Planned Maintenance &amp; Shutdown Support</span>
+                                    </div>
+                                </div>
+                                <div class="dropdown-item">
+                                    <i class="fas fa-robot" aria-hidden="true"></i>
+                                    <div>
+                                        <a href="../kosmek-products.html">KOSMEK Products</a>
+                                        <span>Clamping, Workholding &amp; Automation</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <a href="../who-we-support.html">Who We Support</a>
+                <a href="../sectors.html">Sectors</a>
+                <a href="../capability-statement.html">Capability Statement</a>
+                
+
+                <!-- Blog -->
+                <a href="../blog.html">Blog</a>
+
+                <a href="../contact.html">Contact</a>
+                <a href="../contact.html?enquiry=project" class="quote-nav-btn">Discuss a Project</a>
+            </div>
+
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header class="blog-hero blog-hero-with-image">
+            <img class="blog-hero-image" src="../assets/images/SectorPhotos/water.jpg" alt="Aerial view of tanks and process equipment at a wastewater treatment works"
+                width="1280" height="853" fetchpriority="high">
+            <div class="container">
+                <div class="blog-hero-inner">
+                    <div class="blog-breadcrumb" role="navigation" aria-label="Breadcrumb">
+                        <a href="/">Home</a><span aria-hidden="true">/</span>
+                        <a href="../blog.html">Blog</a><span aria-hidden="true">/</span>
+                        <span aria-current="page">Pumping Station Controls Upgrade</span>
+                    </div>
+                    <span class="section-tag">Water &amp; Wastewater · UK Infrastructure</span>
+                    <h1 id="article-title">How to Plan a Pumping Station Controls Upgrade</h1>
+                    <p class="blog-lead">A practical checklist for scoping a UK pumping station upgrade, from the control panel and telemetry to changeover, testing and handover.</p>
+                    <div class="blog-meta">
+                        <span><i class="fas fa-calendar-check" aria-hidden="true"></i> <time datetime="2026-12-04">Published: 4 December 2026</time></span>
+                        <span><i class="fas fa-user" aria-hidden="true"></i> Smart Flow Engineering</span>
+                        <span><i class="fas fa-clock" aria-hidden="true"></i> 5 min read</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="blog-shell" aria-label="Article and related resources">
+            <div class="container">
+                <div class="blog-layout">
+                    <article class="blog-article" aria-labelledby="article-title">
+                        <p>Start a pumping station controls upgrade by agreeing what problem the work must solve, which equipment can stay and what the operator needs to keep running during changeover. Give each bidder the same brief, including the telemetry requirements and the tests that will prove the upgraded station is ready for service.</p>
+
+                        <p>An obsolete controller, unreliable level readings and alarms missing at the control room can each call for different work. Ask the operator for recent fault records and a description of how the station is used. Those details help the survey team identify what needs investigation before anyone prices a replacement panel or writes a commissioning plan.</p>
+
+                        <div class="blog-callout blog-service-card">
+                            <p class="blog-service-card-title"><i class="fas fa-tools" aria-hidden="true"></i> Need engineering support for a pumping station upgrade?</p>
+                            <p>See our <a href="../water-wastewater.html">water and wastewater automation services</a> for control panel upgrades, SCADA and telemetry integration, and commissioning.</p>
+                        </div>
+
+                        <h2 id="site-survey">Survey the existing pumping station</h2>
+                        <p>Use the survey to set the boundary of the work. Record what will be retained, replaced or investigated further. Compare the drawings with the installed equipment, since later modifications may only appear in site records or software backups. Ask the asset owner for the applicable specifications and witness requirements. For sewer adoption projects in England, see <a href="https://www.water.org.uk/sewerage-sector-guidance-approved-documents">Water UK's sewerage sector guidance and local pumping station practices</a>.</p>
+
+                        <div class="blog-table-wrap" role="region" aria-labelledby="site-survey" tabindex="0">
+                            <table class="blog-table">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">What to survey</th>
+                                        <th scope="col">What to confirm before obtaining quotes</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Pumps, starters and drives</strong></td>
+                                        <td>Which can be retained, what condition are they in, and are the existing interfaces suitable for the proposed controls?</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Control panel and controller</strong></td>
+                                        <td>Identify the programmable logic controller (PLC), available software backups, panel drawings and any hardware that is difficult to support.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Level and flow instruments</strong></td>
+                                        <td>Record which instruments are in service, how readings are used and where recurring faults or unreliable readings have been reported.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>SCADA and telemetry</strong></td>
+                                        <td>Confirm what the control room receives, what the upgrade needs to add or change and who owns the receiving system.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Working constraints</strong></td>
+                                        <td>Record access, the operator's permitted outage windows, continuity requirements and who will witness acceptance tests.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <h2 id="telemetry-and-scada">Specify SCADA and telemetry requirements</h2>
+                        <p>Agree what operators need to see at the station and in the control room. Document the signals and alarms in a telemetry point list. Depending on the station, this may include pump running and fault status, measured level, flow readings and loss of communications. For each agreed point, record its source, how it should appear remotely and who will verify it.</p>
+                        <p>When the request is for better flow control, ask the operator to define the problem in measurable terms. For example, if the complaint is erratic flow, confirm whether there is a reliable measurement and agree how the design team will assess improvement under representative operating conditions. Set responsibilities for both the local controls and the receiving SCADA system so quotes cover the full interface.</p>
+
+                        <h2 id="changeover-planning">Plan changeover around the station's operating needs</h2>
+                        <p>Ask the contractor to explain what will be out of service, for how long and how the station will continue to meet the operator's agreed requirements. Where temporary arrangements or phased work are proposed, include them in the price and identify who approves them. Agree the point at which the work pauses, who makes that decision and what contingency is available if acceptance criteria are missed.</p>
+                        <p>Confirm site access and responsibilities for risk assessment, isolation and authorisation before booking the work. The operator and contractor should agree those arrangements for the actual station and the planned work window. See the <a href="https://www.hse.gov.uk/work-equipment-machinery/maintenance.htm">HSE guidance on planning and carrying out equipment maintenance</a>.</p>
+
+                        <h2 id="testing-and-handover">Agree acceptance tests and handover records</h2>
+                        <p><strong>Factory acceptance testing (FAT)</strong> gives the project team a chance to check the assembled panel and agreed control sequences before installation. Decide which signals and operating scenarios can be simulated and record the evidence a witness should see.</p>
+                        <p><strong>Site acceptance testing (SAT)</strong> checks the installed equipment against the approved test plan. Include evidence that signals reach the control room as intended and agree who signs off the return to service. Request as-built drawings, software backups, the final point list and operating instructions as named deliverables. For more on preparation and test evidence, see our <a href="../testing-commissioning.html">testing and commissioning services</a>.</p>
+
+                        <h2 id="quote-checklist">What to include in a pumping station upgrade brief</h2>
+                        <ul class="blog-checklist">
+                            <li><strong>Project objective.</strong> Describe the current problem and the result the operator will accept.</li>
+                            <li><strong>Equipment scope.</strong> List items to retain, replace or assess, and provide available drawings and fault records.</li>
+                            <li><strong>Local and remote interfaces.</strong> Attach the initial point list and identify who owns the panel, telemetry and SCADA work.</li>
+                            <li><strong>Delivery and handover.</strong> State the operating constraints, continuity responsibilities, test witnesses and records needed at handover.</li>
+                        </ul>
+                        <p>Ask bidders to price against that brief and call out assumptions or exclusions. If the work includes migrating a controller, share the relevant information from the <a href="plc-upgrade-services-modernising-control-systems.html">legacy PLC migration guide</a> with the team preparing the scope.</p>
+                        <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+                        <div class="faq-accordion" style="margin: 24px 0;">
+                            <div class="faq-item">
+                                <details>
+                                    <summary>Can you upgrade pumping station controls without replacing the pumps?</summary>
+                                    <div class="faq-content">
+                                        <p>Often, yes. The survey should confirm whether the existing pumps, motors and instruments are serviceable and compatible with the proposed controls. Ask the designer to record which equipment will be retained, any limits on its use and how it will be tested.</p>
+                                    </div>
+                                </details>
+                            </div>
+
+                            <div class="faq-item">
+                                <details>
+                                    <summary>Can a telemetry upgrade be scoped separately from a control panel replacement?</summary>
+                                    <div class="faq-content">
+                                        <p>Yes, where the existing panel can reliably provide the required signals and the asset owner approves the interface. Ask the supplier to state what will change locally, what will change in the remote monitoring system and who will prove the link end to end.</p>
+                                    </div>
+                                </details>
+                            </div>
+
+                            <div class="faq-item">
+                                <details>
+                                    <summary>Can a pumping station stay in service during a controls upgrade?</summary>
+                                    <div class="faq-content">
+                                        <p>That depends on the site, available pumping capacity and the amount of work needed. Before fixing a programme, ask the operator and contractor to agree what must stay available, how continuity will be managed and what would trigger a pause or a return to the previous arrangement.</p>
+                                    </div>
+                                </details>
+                            </div>
+
+                            <div class="faq-item">
+                                <details>
+                                    <summary>What is the difference between FAT and SAT for a pumping station upgrade?</summary>
+                                    <div class="faq-content">
+                                        <p>Factory acceptance testing checks the assembled panel and agreed control sequences before installation, often with simulated inputs. Site acceptance testing checks the installed equipment with the actual instruments, pumps and remote monitoring system before handover.</p>
+                                    </div>
+                                </details>
+                            </div>
+
+                            <div class="faq-item">
+                                <details>
+                                    <summary>What documents should the contractor hand over after commissioning?</summary>
+                                    <div class="faq-content">
+                                        <p>Agree the deliverables in the brief. Typical items include as-built drawings, the updated alarm and telemetry point lists, software backups, test records and operating instructions. Ask for named owners and dates for any outstanding items.</p>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+
+                        <div class="blog-cta">
+                            <h2>Discuss your pumping station upgrade</h2>
+                            <p>Tell us what the station needs to achieve, what equipment is in place and when the work is planned.</p>
+                            <a href="../contact.html?enquiry=project" class="btn-primary">Discuss your project <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                    </article>
+
+                    <aside class="blog-sidebar" aria-label="Related resources">
+                        <div class="blog-sidebar-card">
+                            <h3>In this article</h3>
+                            <ul>
+                                <li><a href="#site-survey">Pumping station site survey</a></li>
+                                <li><a href="#telemetry-and-scada">SCADA and telemetry requirements</a></li>
+                                <li><a href="#changeover-planning">Changeover planning</a></li>
+                                <li><a href="#testing-and-handover">Acceptance tests and handover</a></li>
+                                <li><a href="#quote-checklist">Upgrade brief checklist</a></li>
+                                <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+                            </ul>
+                        </div>
+                        <div class="blog-sidebar-card">
+                            <h3>Related Services</h3>
+                            <ul>
+                                <li><a href="../water-wastewater.html">Water &amp; Wastewater Automation</a></li>
+                                <li><a href="../automation-control.html">Controls &amp; PLCs</a></li>
+                                <li><a href="../electrical-meica.html">Electrical &amp; MEICA Installation</a></li>
+                                <li><a href="../testing-commissioning.html">Testing &amp; Commissioning</a></li>
+                            </ul>
+                        </div>
+                        <div class="blog-sidebar-card">
+                            <h3>More Engineering Insights</h3>
+                            <ul>
+                                <li><a href="plc-upgrade-services-modernising-control-systems.html">Legacy PLC Migration Guide</a></li>
+                                <li><a href="drive-retrofit-services.html">AC &amp; DC Drives: When to Retrofit or Replace</a></li>
+                                <li><a href="automation-health-check-downtime-obsolescence-uk-manufacturing.html">Automation Obsolescence Audits</a></li>
+                                <li><a href="../blog.html">All Engineering Insights</a></li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <!-- First column: Logo + details + SOCIAL MEDIA LINKS -->
+                <div class="footer-col">
+                    <img src="../assets/images/Logo/logo.png" alt="Smart Flow Engineering Logo"
+                        onerror="this.src='https://placehold.co/200x60?text=Smart+Flow+Engineering'">
+                    <a href="https://pearlcon.com/">
+                        <p>A Pearlcon Company — MRO &amp; Global Supplier Solutions</p>
+                    </a>
+                    <p>Achilles Registered | SafeContractor Approved</p>
+                    <p>Company No: 16474909</p>
+
+                    <!-- Social Media Links-->
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/company/smartflow-engineering/" class="social-icon"
+                            aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C0.792 0 0 0.774 0 1.729v20.542C0 23.227 0.792 24 1.771 24h20.451c0.979 0 1.771-0.773 1.771-1.729V1.729C24 0.774 23.206 0 22.225 0z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM12 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.376.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.376-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Second column: Services-->
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <a href="../drives-motion.html">Industrial Drives</a>
+                    <a href="../automation-control.html">Controls &amp; PLCs</a>
+                    <a href="../electrical-meica.html">Electrical Systems</a>
+                    <a href="../testing-commissioning.html">Testing &amp; Commissioning</a>
+                    <a href="../technical-support.html">Maintenance &amp; Reliability Support</a>
+                </div>
+
+                <!-- Third column: Sectors -->
+                <div class="footer-col">
+                    <h4>Sectors</h4>
+                    <a href="../manufacturing.html">Manufacturing</a>
+                    <a href="../packaging.html">Packaging</a>
+                    <a href="../food-beverage.html">Food & Beverage</a>
+                    <a href="../water-wastewater.html">Water & Wastewater</a>
+                </div>
+
+                <!-- Fourth column: Contact-->
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>38F Chigwell Lane, Loughton</p>
+                    <p>IG10 3NY, United Kingdom</p>
+                    <p>+44-1234 440 530</p>
+                    <p>sales@smartfloweng.com</p>
+                </div>
+            </div>
+
+
+            <div class="footer-legal">
+
+                <div class="copyright">
+                    © <span class="current-year">2026</span> Smart Flow Engineering Ltd. All rights reserved.
+                </div>
+            </div>
+            <div class="developer-credit">
+                <span>Managed, developed & designed by </span>
+                <a href="https://www.aliothdigital.com" target="_blank" rel="noopener noreferrer">
+                    Alioth Digital Studios
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        style="display: inline-block; margin-left: 3px;">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                        <polyline points="15 3 21 3 21 9" />
+                        <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                </a>
+                <span class="heart">✦</span>
+                <span>Expert engineering solutions</span>
+            </div>
+
+        </div>
+    </footer>
+    <script src="../js/main.js?v=20261130-services-navigation"></script>
+</body>
+
+</html>
