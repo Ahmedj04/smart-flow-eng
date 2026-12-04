@@ -4056,6 +4056,10 @@ select {
 
 .blog-article > :first-child { margin-top: 0; }
 
+.blog-article [id] {
+    scroll-margin-top: 100px;
+}
+
 .blog-article h2 {
     margin-top: 42px;
     padding-top: 4px;
