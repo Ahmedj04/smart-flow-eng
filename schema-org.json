@@ -1,28 +1,29 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://smartfloweng.com/#organization",
   "name": "Smart Flow Engineering",
-  "alternateName": "Smart Flow Engineering Ltd",
-  "url": "https://www.smartfloweng.com",
-  "logo": "https://www.smartfloweng.com/assets/images/Logo/logo.png",
-  "image": "https://www.smartfloweng.com/assets/images/Logo/logo.png",
-  "description": "Smart Flow Engineering supports system integrators, OEMs, contractors and industrial operators with industrial electrical installation, automation integration, drives and control upgrades, testing and commissioning.",
+  "legalName": "Smart Flow Engineering Ltd",
+  "url": "https://smartfloweng.com/",
+  "description": "Industrial electrical installation, automation integration, drives and control upgrades, testing and commissioning.",
+  "telephone": "+44 1234 440530",
   "email": "sales@smartfloweng.com",
-  "telephone": "+44-1234-440530",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "38F Chigwell Lane",
     "addressLocality": "Loughton",
     "postalCode": "IG10 3NY",
-    "addressCountry": "UK"
+    "addressCountry": "GB"
   },
+  "logo": "https://smartfloweng.com/assets/images/Logo/logo.png",
+  "image": "https://smartfloweng.com/assets/images/Logo/logo.png",
   "foundingDate": "2024",
   "founder": {
     "@type": "Person",
     "name": "Smart Flow Engineering Team"
   },
   "sameAs": [
-    "https://www.linkedin.com/company/smartfloweng",
+    "https://www.linkedin.com/company/smartflow-engineering/",
     "https://twitter.com/smartfloweng",
     "https://www.facebook.com/smartfloweng"
   ],
