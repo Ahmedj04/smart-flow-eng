@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <title>Packaging Conveyor Retrofit Shutdown Checklist | Smart Flow</title>
+    <meta name="description" content="Plan a packaging conveyor retrofit around a shutdown. Check PLC and drive compatibility, line transfers, safety interlocks, restart and handover.">
+    <meta name="author" content="Smart Flow Engineering Ltd">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://smartfloweng.com/blog/packaging-conveyor-retrofit-checklist.html">
+    <meta property="og:title" content="Packaging Conveyor Retrofit Checklist for a Planned Shutdown">
+    <meta property="og:description" content="Plan a packaging conveyor retrofit around a shutdown. Check PLC and drive compatibility, line transfers, safety interlocks, restart and handover.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://smartfloweng.com/blog/packaging-conveyor-retrofit-checklist.html">
+    <meta property="og:site_name" content="Smart Flow Engineering">
+    <meta property="og:image" content="https://smartfloweng.com/assets/images/SectorPhotos/packaging.jpg">
+    <meta property="og:image:alt" content="Cartons moving along roller conveyors beside a guarded robot on a packaging line">
+    <meta property="article:published_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-14">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Packaging Conveyor Retrofit Checklist for a Planned Shutdown">
+    <meta name="twitter:description" content="Plan a packaging conveyor retrofit around a shutdown. Check PLC and drive compatibility, line transfers, safety interlocks, restart and handover.">
+    <meta name="twitter:image" content="https://smartfloweng.com/assets/images/SectorPhotos/packaging.jpg">
+    <meta name="twitter:image:alt" content="Cartons moving along roller conveyors beside a guarded robot on a packaging line">
+    <link rel="icon" type="image/x-icon" href="../assets/images/Logo/logo.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/Logo/logo.png">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/main.css?v=20261204-blog-service-cards">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Packaging Conveyor Retrofit Checklist for a Planned Shutdown",
+  "description": "Plan a packaging conveyor retrofit around a shutdown. Check PLC and drive compatibility, line transfers, safety interlocks, restart and handover.",
+  "image": "https://smartfloweng.com/assets/images/SectorPhotos/packaging.jpg",
+  "url": "https://smartfloweng.com/blog/packaging-conveyor-retrofit-checklist.html",
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "author": {
+    "@type": "Organization",
+    "name": "Smart Flow Engineering",
+    "url": "https://smartfloweng.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Smart Flow Engineering",
+    "url": "https://smartfloweng.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://smartfloweng.com/assets/images/Logo/logo.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://smartfloweng.com/blog/packaging-conveyor-retrofit-checklist.html"
+  },
+  "articleSection": "Packaging",
+  "inLanguage": "en-GB"
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://smartfloweng.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://smartfloweng.com/blog.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Packaging Conveyor Retrofit Checklist for a Planned Shutdown",
+      "item": "https://smartfloweng.com/blog/packaging-conveyor-retrofit-checklist.html"
+    }
+  ]
+}
+    </script>
+</head>
+
+<body>
+    <div class="whatsappwidget">
+        <!-- Optional greeting tooltip (auto-hides after 5 seconds) -->
+        <div class="whatsapptooltip" id="whatsappTooltip">
+            <svg fill="currentColor" viewbox="0 0 24 24">
+                <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z">
+                </path>
+            </svg>
+            Need help? Chat with us!
+        </div>
+        <!-- WhatsApp Link with your SVG icon -->
+        <a class="fabwa"
+            href="https://api.whatsapp.com/send?phone=447900138906&amp;text=Hello%20Smart%20Flow%20Engineering%2C%20I%27d%20like%20to%20know%20more%20about%20your%20services."
+            rel="noopener noreferrer" target="_blank">
+            <svg fill="currentColor" viewbox="0 0 24 24">
+                <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z">
+                </path>
+            </svg>
+        </a>
+    </div>
+    
+    <div class="top-bar">
+        <div class="marquee">
+            <span><i class="fas fa-medal"></i> Achilles BuildingConfidence Registered | ID: 00272549</span>
+            <span><i class="fas fa-shield-alt"></i> SafeContractor Approved | Certificate: OG5455</span>
+            <span><i class="fas fa-phone-alt"></i> +44-1234 440 530 | sales@smartfloweng.com</span>
+            <span><i class="fas fa-medal"></i> Achilles BuildingConfidence Registered | ID: 00272549</span>
+            <span><i class="fas fa-shield-alt"></i> SafeContractor Approved | Certificate: OG5455</span>
+            <span><i class="fas fa-phone-alt"></i> +44-1234 440 530 | sales@smartfloweng.com</span>
+        </div>
+    </div>
+    
+    <nav>
+        <div class="container nav-flex">
+            <a href="/" class="logo">
+                <div class="logo-text">
+                    <img src="../assets/images/Logo/logo.png" alt="Smart Flow Engineering">
+                </div>
+            </a>
+
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="../about.html">About Us</a>
+
+                <div class="dropdown">
+                    <div class="dropdown-heading">
+                        <a href="../services.html" class="dropdown-trigger">
+                            Services <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <button type="button" class="dropdown-toggle" aria-label="Toggle Services submenu" aria-expanded="false" aria-controls="services-submenu">
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                    </div>
+
+                    <div class="dropdown-menu" id="services-submenu">
+                        <div class="dropdown-grid">
+
+                            <div class="dropdown-column"><div class="dropdown-item">
+                                    <i class="fas fa-bolt"></i>
+                                    <div>
+                                        <a href="../electrical-meica.html">Electrical Systems</a>
+                                        <span>Panel Wiring &amp; Site Distribution</span>
+                                    </div>
+                                </div>
+                                <div class="dropdown-item">
+                                    <i class="fas fa-sliders-h"></i>
+                                    <div>
+                                        <a href="../drives-motion.html">Industrial Drives</a>
+                                        <span>AC/DC Drive Assessment &amp; Retrofits</span>
+                                    </div>
+                                </div>
+
+                                <div class="dropdown-item">
+                                    <i class="fas fa-microchip"></i>
+                                    <div>
+                                        <a href="../automation-control.html">Controls &amp; PLCs</a>
+                                        <span>PLC, HMI &amp; Control Architecture</span>
+                                    </div>
+                                </div>
+
+                                
+                            </div>
+
+                            <div class="dropdown-column">
+                                <div class="dropdown-item">
+                                    <i class="fas fa-clipboard-check"></i>
+                                    <div>
+                                        <a href="../testing-commissioning.html">Testing &amp; Commissioning</a>
+                                        <span>I/O Checks, Start-up &amp; Handover</span>
+                                    </div>
+                                </div>
+
+                                <div class="dropdown-item">
+                                    <i class="fas fa-headset"></i>
+                                    <div>
+                                        <a href="../technical-support.html">Preventive Maintenance</a>
+                                        <span>Planned Maintenance &amp; Shutdown Support</span>
+                                    </div>
+                                </div>
+                                <div class="dropdown-item">
+                                    <i class="fas fa-robot" aria-hidden="true"></i>
+                                    <div>
+                                        <a href="../kosmek-products.html">KOSMEK Products</a>
+                                        <span>Clamping, Workholding &amp; Automation</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <a href="../who-we-support.html">Who We Support</a>
+                <a href="../sectors.html">Sectors</a>
+                <a href="../capability-statement.html">Capability Statement</a>
+                
+
+                <!-- Blog -->
+                <a href="../blog.html">Blog</a>
+
+                <a href="../contact.html">Contact</a>
+                <a href="../contact.html?enquiry=project" class="quote-nav-btn">Discuss a Project</a>
+            </div>
+
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header class="blog-hero blog-hero-with-image">
+            <img class="blog-hero-image" src="../assets/images/SectorPhotos/packaging.jpg" alt="Cartons moving along roller conveyors beside a guarded robot on a packaging line"
+                width="1264" height="848" fetchpriority="high">
+            <div class="container">
+                <div class="blog-hero-inner">
+                    <div class="blog-breadcrumb" role="navigation" aria-label="Breadcrumb">
+                        <a href="/">Home</a><span aria-hidden="true">/</span>
+                        <a href="../blog.html">Blog</a><span aria-hidden="true">/</span>
+                        <span aria-current="page">Packaging Conveyor Retrofit Checklist</span>
+                    </div>
+                    <span class="section-tag">Packaging</span>
+                    <h1 id="article-title">Packaging Conveyor Retrofit Checklist for a Planned Shutdown</h1>
+                    <p class="blog-lead">Use this checklist to scope a packaging conveyor controls upgrade, prepare for the shutdown and agree what must pass before production restarts.</p>
+                    <div class="blog-meta">
+                        <span><i class="fas fa-calendar-check" aria-hidden="true"></i> <time datetime="2026-12-14">14 December 2026</time></span>
+                        <span><i class="fas fa-user" aria-hidden="true"></i> Smart Flow Engineering</span>
+                        <span><i class="fas fa-clock" aria-hidden="true"></i> 5 min read</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="blog-shell" aria-label="Article and related resources">
+            <div class="container">
+                <div class="blog-layout">
+                    <article class="blog-article" aria-labelledby="article-title">
+                        <p>A replacement drive can run a conveyor correctly on its own and still leave cartons backing up at the next machine. Before a planned shutdown, work out how each conveyor zone should respond when a filler, case packer or palletiser stops accepting product. Use this checklist to agree what changes, what stays in service and how the line will be tested before handover.</p>
+
+                        <aside class="service-detail-card" aria-labelledby="conveyor-service-card-title" style="margin: 0 0 28px 0; background: var(--gray-50); border-left: 4px solid var(--secondary);">
+                            <div class="service-content-side" style="padding: 18px 22px;">
+                                <h2 id="conveyor-service-card-title" style="color: var(--primary); margin: 0 0 6px 0; padding: 0; font-size: 1rem;"><i class="fas fa-tools" aria-hidden="true" style="color: var(--secondary); margin-right: 8px;"></i> Planning a packaging conveyor retrofit?</h2>
+                                <p style="margin: 0 0 8px; font-size: 0.95rem;">Smart Flow Engineering can help assess existing PLCs and drives, plan the upgrade around your shutdown, and test transfers between conveyors and adjacent machines.</p>
+                                <a href="../packaging.html#conveyor-controls-and-retrofits" style="color: var(--secondary-dark); font-weight: 700; text-decoration: underline;">Explore conveyor controls and retrofits</a>
+                            </div>
+                        </aside>
+
+                        <h2 id="record-the-existing-line">1. Record how the packaging line runs today</h2>
+                        <ul class="blog-checklist">
+                            <li><strong>Walk the line with production and maintenance.</strong> Mark the affected conveyor zones, transfer points, accumulation areas and interfaces with adjacent machines. Record where jams, speed mismatches or nuisance stops occur and which pack formats are affected.</li>
+                            <li><strong>Record the operating baseline.</strong> Capture representative line speeds, product spacing and accumulation behaviour. Note the normal restart sequence and any known faults that the retrofit needs to address.</li>
+                            <li><strong>Gather the current drawings and backups.</strong> Record PLC, operator interface (HMI) and drive model numbers and firmware. Gather the I/O list, electrical drawings, PLC and HMI projects and drive parameter files. Confirm who can restore the backups and what software or licences they need.</li>
+                        </ul>
+
+                        <h2 id="check-plc-and-drive-compatibility">2. Check PLC and drive compatibility before ordering</h2>
+                        <ul class="blog-checklist">
+                            <li><strong>Match the drives to the application.</strong> Ask the engineer to check the supply, motor nameplate data, load, speed range and braking duty. Confirm what the replacement needs for speed feedback, communications and panel space.</li>
+                            <li><strong>Map the inputs and outputs (I/O).</strong> Record the sensors, motor commands, speed references, fault feedback and any interfaces affected by the change. Identify which field wiring and devices can be retained and which need adaptation or replacement.</li>
+                            <li><strong>Agree the signals at each machine boundary.</strong> Document what “ready to receive”, “blocked” and “faulted” mean at each transfer. Agree which machine stops releasing product and what must happen before it resumes.</li>
+                        </ul>
+                        <p>If the scope includes both the drive and the controller, compare the options in our <a href="drive-retrofit-services.html">AC and DC drive retrofit guide</a> and <a href="plc-upgrade-services-modernising-control-systems.html">legacy PLC migration guide</a>.</p>
+
+                        <h2 id="prepare-the-shutdown">3. Prepare the shutdown and set a rollback decision time</h2>
+                        <ul class="blog-checklist">
+                            <li><strong>Complete work off-line where possible.</strong> Stage hardware, labels and spares. Bench-test the revised PLC and drive configuration and simulate signals from adjacent equipment where practical. List the live interfaces that still need to be proved on site.</li>
+                            <li><strong>Agree the work sequence and who owns each stage.</strong> Allow time for installation, site checks, safety validation, product trials and handover. Confirm who controls permits, who carries out the work and who can release the line to production.</li>
+                            <li><strong>Review guarding, interlocks and isolation.</strong> Have a competent person review which safety functions the retrofit affects and agree how they will be validated, including guards, emergency stops and restart behaviour where applicable. The site’s safe system of work should cover isolation and stored energy. See the HSE’s <a href="https://www.hse.gov.uk/work-equipment-machinery/maintenance.htm">guidance on safe equipment maintenance</a>.</li>
+                            <li><strong>Set the latest time to decide whether to roll back.</strong> Allow time to restore and recheck the previous configuration if acceptance criteria are missed. Confirm the parts, backups and people are available. If restoration is impractical, agree how the line will be left safe and how production will be rescheduled.</li>
+                        </ul>
+
+                        <h2 id="test-transfers-and-restart">4. Prove transfers and restart with connected machines</h2>
+                        <p>After the installation checks and the agreed safety validation for the relevant stage, prove the changed I/O and run the line through the approved test sequence. Record the expected response, actual response, result and evidence for each test. Include representative packs and the operating speeds agreed with production.</p>
+                        <div class="blog-table-wrap" role="region" aria-labelledby="test-scenarios" tabindex="0">
+                            <table class="blog-table">
+                                <caption id="test-scenarios">Example packaging conveyor restart checks</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Scenario</th>
+                                        <th scope="col">What to verify</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <th scope="row">Case packer stops accepting product</th>
+                                        <td>Upstream release pauses as specified, cartons accumulate in the intended zones and the line indicates where the blockage is.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Transfer sensor or drive reports a fault</th>
+                                        <td>The affected zones respond as specified, the HMI identifies the fault and the operator can follow the approved recovery sequence.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">An interlock operates or power returns</th>
+                                        <td>Under the approved test procedure, the competent team verifies the specified safe response and confirms that motion can resume only under the approved restart conditions.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">The line resumes with product</th>
+                                        <td>The tested pack formats transfer cleanly from infeed to discharge, with the agreed spacing, speed and accumulation behaviour.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p>Use the <a href="fat-sat-checklists-industrial-automation.html">FAT and SAT checklists</a> to turn these scenarios into signed test records.</p>
+
+                        <h2 id="release-and-handover">5. Hand the conveyor back to production</h2>
+                        <ul class="blog-checklist">
+                            <li><strong>Record the release decision.</strong> Capture functional and safety validation evidence, production trial results and unresolved items with an owner and due date. Agree who signs off return to service and what would stop the release.</li>
+                            <li><strong>Save the as-built configuration.</strong> Hand over the approved drawings, I/O list, PLC and HMI backups and final drive parameters. Brief operators and maintenance on changed alarms, controls and restart procedures.</li>
+                        </ul>
+
+                        <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+                        <h3>Can we upgrade packaging line automation and keep the existing conveyors?</h3>
+                        <p>Often, if the conveyor mechanics are in good condition and suit the required speed, load and pack formats. A conveyor PLC upgrade can retain compatible sensors and field wiring. Check the condition of the equipment and confirm how the upgraded controls will communicate with adjacent machines before finalising the scope.</p>
+                        <h3>Can we reuse the existing conveyor motors in a VFD retrofit?</h3>
+                        <p>Yes, if the motors are in suitable condition and compatible with the replacement variable frequency drive (VFD) and the application. Share the motor nameplate and existing drive model so the engineer can check the speed range, load, braking and any encoder feedback.</p>
+                        <h3>How long should we allow for a packaging conveyor retrofit shutdown?</h3>
+                        <p>The window depends on how many conveyor zones and machine interfaces change, and how much work can be completed before the shutdown. Allow time for installation, safety validation, tests with connected machines, production trials and rollback. Agree the latest time to start rollback while there is still time to restore and recheck the line.</p>
+                        <h3>What should we test before restarting a packaging conveyor after a retrofit?</h3>
+                        <p>Check that sensors, drives and signals between machines respond as specified. Test how the line handles a blocked transfer, a drive fault and a controlled restart. Have the competent team validate the affected guards, emergency stops and safety interlocks. Record the results from a trial with representative packs before signing off the line.</p>
+                        <h3>What should we send for a packaging conveyor retrofit quote?</h3>
+                        <p>Share your site location, conveyor layout, PLC and drive models, the fault or upgrade you want to address and your proposed shutdown dates. Identify the machines feeding or receiving product, and include any available electrical drawings, I/O lists and software backups.</p>
+
+                        <div class="blog-cta">
+                            <h2>Plan your packaging conveyor retrofit</h2>
+                            <p>Tell us which conveyor zones need attention and when they can come offline. We can discuss the controls, drives, machine interfaces and commissioning work for your shutdown.</p>
+                            <a href="../contact.html?enquiry=automation" class="btn-primary">Discuss your conveyor retrofit <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                    </article>
+
+                    <aside class="blog-sidebar" aria-label="Related resources">
+                        <div class="blog-sidebar-card">
+                            <h3>In this article</h3>
+                            <ul>
+                                <li><a href="#record-the-existing-line">Record the existing line</a></li>
+                                <li><a href="#check-plc-and-drive-compatibility">Check PLC and drive compatibility</a></li>
+                                <li><a href="#prepare-the-shutdown">Prepare the shutdown</a></li>
+                                <li><a href="#test-transfers-and-restart">Test transfers and restart</a></li>
+                                <li><a href="#release-and-handover">Release and handover</a></li>
+                                <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+                            </ul>
+                        </div>
+                        <div class="blog-sidebar-card">
+                            <h3>Related Services</h3>
+                            <ul>
+                                <li><a href="../packaging.html#conveyor-controls-and-retrofits">Packaging conveyor controls</a></li>
+                                <li><a href="../automation-control.html">Controls &amp; PLCs</a></li>
+                                <li><a href="../drives-motion.html">Industrial Drives</a></li>
+                                <li><a href="../testing-commissioning.html">Testing &amp; Commissioning</a></li>
+                            </ul>
+                        </div>
+                        <div class="blog-sidebar-card">
+                            <h3>More Engineering Insights</h3>
+                            <ul>
+                                <li><a href="drive-retrofit-services.html">AC and DC Drive Retrofits</a></li>
+                                <li><a href="plc-upgrade-services-modernising-control-systems.html">Legacy PLC Migration Guide</a></li>
+                                <li><a href="fat-sat-checklists-industrial-automation.html">FAT and SAT Checklists</a></li>
+                                <li><a href="../blog.html">All Engineering Insights</a></li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <!-- First column: Logo + details + SOCIAL MEDIA LINKS -->
+                <div class="footer-col">
+                    <img src="../assets/images/Logo/logo.png" alt="Smart Flow Engineering Logo"
+                        onerror="this.src='https://placehold.co/200x60?text=Smart+Flow+Engineering'">
+                    <a href="https://pearlcon.com/">
+                        <p>A Pearlcon Company — MRO &amp; Global Supplier Solutions</p>
+                    </a>
+                    <p>Achilles Registered | SafeContractor Approved</p>
+                    <p>Company No: 16474909</p>
+
+                    <!-- Social Media Links-->
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/company/smartflow-engineering/" class="social-icon"
+                            aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C0.792 0 0 0.774 0 1.729v20.542C0 23.227 0.792 24 1.771 24h20.451c0.979 0 1.771-0.773 1.771-1.729V1.729C24 0.774 23.206 0 22.225 0z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM12 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.376.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.376-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Second column: Services-->
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <a href="../drives-motion.html">Industrial Drives</a>
+                    <a href="../automation-control.html">Controls &amp; PLCs</a>
+                    <a href="../electrical-meica.html">Electrical Systems</a>
+                    <a href="../testing-commissioning.html">Testing &amp; Commissioning</a>
+                    <a href="../technical-support.html">Maintenance &amp; Reliability Support</a>
+                </div>
+
+                <!-- Third column: Sectors -->
+                <div class="footer-col">
+                    <h4>Sectors</h4>
+                    <a href="../manufacturing.html">Manufacturing</a>
+                    <a href="../packaging.html">Packaging</a>
+                    <a href="../food-beverage.html">Food & Beverage</a>
+                    <a href="../water-wastewater.html">Water & Wastewater</a>
+                    <a href="../data-centres.html">Data Centres</a>
+                </div>
+
+                <!-- Fourth column: Contact-->
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>38F Chigwell Lane, Loughton</p>
+                    <p>IG10 3NY, United Kingdom</p>
+                    <p>+44-1234 440 530</p>
+                    <p>sales@smartfloweng.com</p>
+                </div>
+            </div>
+
+
+            <div class="footer-legal">
+
+                <div class="copyright">
+                    © <span class="current-year">2026</span> Smart Flow Engineering Ltd. All rights reserved.
+                </div>
+            </div>
+            <div class="developer-credit">
+                <span>Managed, developed & designed by </span>
+                <a href="https://www.aliothdigital.com" target="_blank" rel="noopener noreferrer">
+                    Alioth Digital Studios
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        style="display: inline-block; margin-left: 3px;">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                        <polyline points="15 3 21 3 21 9" />
+                        <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                </a>
+                <span class="heart">✦</span>
+                <span>Expert engineering solutions</span>
+            </div>
+
+        </div>
+    </footer>
+    <script src="../js/main.js?v=20261130-services-navigation"></script>
+</body>
+
+</html>
