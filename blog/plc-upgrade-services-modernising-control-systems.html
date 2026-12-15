@@ -18,7 +18,7 @@
     <meta property="og:image:alt" content="PLC upgrade and industrial automation control panel wiring">
     <meta property="og:site_name" content="Smart Flow Engineering">
     <meta property="article:published_time" content="2026-11-10">
-    <meta property="article:modified_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-15">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Legacy PLC Migration Guide: Planning, Testing &amp; Commissioning">
     <meta name="twitter:description" content="Compare migration paths for Siemens S5 and S7-300 and Allen-Bradley SLC 500 and PLC-5. Plan a UK PLC upgrade, from assessment to commissioning.">
@@ -38,7 +38,7 @@
   "url": "https://smartfloweng.com/blog/plc-upgrade-services-modernising-control-systems.html",
   "image": "https://smartfloweng.com/assets/images/Blog/plc-upgrade-services-modernising-control-systems.avif",
   "datePublished": "2026-11-10",
-  "dateModified": "2026-12-14",
+  "dateModified": "2026-12-15",
   "author": {
     "@type": "Organization",
     "name": "Smart Flow Engineering",
@@ -272,7 +272,7 @@
                     <h1>Legacy PLC Migration Guide: Planning, Testing &amp; Commissioning</h1>
                     <p class="blog-lead">A strategic engineering pathway to modernise legacy operational technology (OT), improve diagnostic visibility, and eliminate single points of failure without committing to full production line replacements.</p>
                     <div class="blog-meta">
-                        <span><i class="fas fa-calendar-check" aria-hidden="true"></i> <time datetime="2026-12-14">Updated: 14 December 2026</time></span>
+                        <span><i class="fas fa-calendar-check" aria-hidden="true"></i> <time datetime="2026-12-15">Updated: 15 December 2026</time></span>
                         <span><i class="fas fa-user"></i> Smart Flow Engineering</span>
                         <span><i class="fas fa-clock"></i> 8 min read</span>
                     </div>
@@ -346,10 +346,12 @@
 
                         <ul class="blog-checklist">
                             <li><strong>Siemens SIMATIC S5 to S7-1500.</strong> Review the STEP 5 program backup, electrical drawings and I/O list. Check which field wiring can stay and which parts of the original logic need to be converted or rebuilt.</li>
-                            <li><strong>Siemens SIMATIC S7-300 to S7-1500.</strong> Check the STEP 7 project, CPU and module list, and any connections to HMIs, PROFIBUS devices and third-party equipment. Confirm which interfaces and program blocks need changes.</li>
+                            <li><strong>Siemens SIMATIC S7-300 to S7-1500.</strong> Check which I/O modules, HMIs and PROFIBUS devices can stay in service, and identify the program blocks and third-party interfaces that need changes.</li>
                             <li><strong>Allen-Bradley SLC 500 to CompactLogix 5380.</strong> Review the RSLogix 500 project and 1746 I/O inventory. Check whether existing I/O can be retained during a staged migration and identify any legacy serial or DH-485 connections.</li>
                             <li><strong>Allen-Bradley PLC-5 to ControlLogix.</strong> Check the RSLogix 5 project, any 1771 I/O, and any Remote I/O or Data Highway Plus connections. Agree which equipment to retain and which network or I/O changes are needed before cutover.</li>
                         </ul>
+
+                        <p><strong>Preparing a Siemens STEP 7 project for TIA Portal.</strong> Before planning an S7-300 to S7-1500 migration, gather the latest STEP 7 project archive and record which software version was used to save it. Include the CPU and module part numbers, any separate HMI project or drive parameter files, and available I/O lists and network drawings. Ask your engineer to check that the archive matches the running system and confirm which parts of the program can be carried over to TIA Portal before you book the shutdown.</p>
 
                         <p>Before quoting a PLC migration, we review the installed PLC model, the available program backup, the existing I/O and the planned shutdown window. This helps us determine which modules and field wiring can stay, what needs to change and what we can test before the shutdown. When you contact our <a href="../automation-control.html">Controls &amp; PLCs team</a>, include your site location and any I/O lists or electrical drawings you have.</p>
 
