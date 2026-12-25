@@ -141,7 +141,7 @@
 
     <url>
         <loc>https://smartfloweng.com/blog/automation-health-check-downtime-obsolescence-uk-manufacturing.html</loc>
-        <lastmod>2026-11-30</lastmod>
+        <lastmod>2026-12-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -174,10 +174,31 @@
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
+
+    <url>
+        <loc>https://smartfloweng.com/oem-machine-installation.html</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
     
     <url>
         <loc>https://smartfloweng.com/drives-motion.html</loc>
         <lastmod>2026-12-23</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://smartfloweng.com/dc-drive-retrofit.html</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://smartfloweng.com/vfd-retrofit-services.html</loc>
+        <lastmod>2026-12-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -192,6 +213,20 @@
     <url>
         <loc>https://smartfloweng.com/technical-support.html</loc>
         <lastmod>2026-12-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://smartfloweng.com/factory-shutdown-support.html</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://smartfloweng.com/automation-obsolescence-assessment.html</loc>
+        <lastmod>2026-12-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
