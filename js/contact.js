@@ -7,6 +7,9 @@
     const status = document.getElementById('contact-form-status');
     const endpoint = form.getAttribute('action');
     const originalLabel = submit.innerHTML;
+    const enquiryType = form.elements.namedItem('service');
+    const enquiryMessage = form.elements.namedItem('message');
+    const defaultPlaceholder = enquiryMessage.placeholder;
     let sending = false;
 
     // Preserve older enquiry links and preselect options from the current list.
@@ -18,11 +21,19 @@
         };
         const route = new URLSearchParams(window.location.search).get('enquiry');
         const choice = Object.prototype.hasOwnProperty.call(legacyRoutes, route) ? legacyRoutes[route] : route;
-        const enquiryType = form.elements.namedItem('service');
         if (choice && Array.from(enquiryType.options).some(option => option.value === choice)) {
             enquiryType.value = choice;
         }
     }
+
+    function updateMessagePrompt() {
+        enquiryMessage.placeholder = enquiryType.value === 'kosmek'
+            ? 'Describe the part, operation and what is going wrong. Include hole size, machine or robot details and timing if known.'
+            : defaultPlaceholder;
+    }
+
+    enquiryType.addEventListener('change', updateMessagePrompt);
+    updateMessagePrompt();
 
     function showStatus(message, kind) {
         status.textContent = message;
@@ -66,8 +77,12 @@
                 return;
             }
             form.reset();
+            updateMessagePrompt();
             showStatus('Thank you. Your message has been submitted to Smart Flow Engineering.', 'success');
             status.focus();
+            if (payload.service === 'kosmek') {
+                window.gtag?.('event', 'generate_lead', { lead_type: 'kosmek_application' });
+            }
         } catch (_) {
             showStatus('We couldn’t confirm that your message was sent. Your details are still here. Please try again or call +44 1234 440 530.', 'error');
             status.focus();

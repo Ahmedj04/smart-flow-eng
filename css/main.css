@@ -4964,8 +4964,24 @@ select {
 .kosmek-feature-visual figcaption span { display: block; color: #c9d9e9; font-size: .85rem; line-height: 1.6; }
 
 .kosmek-hero { padding-top: 36px; }
-.kosmek-breadcrumb { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 46px; font-size: .84rem; color: var(--gray-500); }
-.kosmek-breadcrumb a { color: var(--secondary-dark); }
+.kosmek-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 36px;
+    color: var(--gray-500);
+    font-size: .84rem;
+    line-height: 1.5;
+}
+
+.kosmek-breadcrumb a {
+    color: var(--secondary-dark);
+    text-decoration: none;
+}
+
+.kosmek-breadcrumb a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.kosmek-breadcrumb > span[aria-hidden="true"] { color: var(--gray-400); }
 .kosmek-hero h1 { margin-bottom: 22px; font-size: clamp(2.35rem, 4.2vw, 3.9rem); letter-spacing: -1.6px; line-height: 1.08; }
 .kosmek-hero-visual > img { display: block; width: 100%; height: auto; aspect-ratio: 1.35; object-fit: contain; padding: 26px; }
 .kosmek-hero-visual figcaption { padding: 18px 24px; border-top: 1px solid var(--gray-200); color: var(--gray-600); font-size: .84rem; }
@@ -4995,6 +5011,8 @@ select {
 .kosmek-product-card:hover { border-color: #aacbd3; box-shadow: var(--shadow-lg); }
 .kosmek-product-image { display: flex; align-items: center; justify-content: center; height: 218px; padding: 24px; background: #f4f7fa; border-bottom: 1px solid var(--gray-200); }
 .kosmek-product-image img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.kosmek-hole-product-image { height: 200px; padding: 20px 32px; background: #fff; }
+.kosmek-hole-product-image img { max-width: 310px; }
 .kosmek-product-image-photo { padding: 0; }
 .kosmek-product-image-photo img { object-fit: cover; }
 .kosmek-product-body { display: flex; flex-direction: column; flex: 1; padding: 26px; }
@@ -5010,6 +5028,58 @@ select {
 .kosmek-components-section { padding: 76px 0; background: var(--gray-50); border-block: 1px solid var(--gray-200); }
 .kosmek-component-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .kosmek-component { padding: 28px; background: #fff; border: 1px solid var(--gray-200); border-radius: var(--radius-xl); }
+.kosmek-component-visual { padding: 0 0 24px; overflow: hidden; }
+.kosmek-component-image { display: block; width: 100%; height: 175px; margin-bottom: 22px; padding: 20px 28px; object-fit: contain; background: #fff; border-bottom: 1px solid var(--gray-200); }
+.kosmek-component-visual > :not(.kosmek-component-image) { margin-right: 24px; margin-left: 24px; }
+.kosmek-component-visual > i { margin-bottom: 15px; }
+.kosmek-component-visual > a:last-child { display: inline-block; margin-top: 4px; }
+.kosmek-hole-options-section .kosmek-heading { max-width: 800px; margin-bottom: 28px; }
+.kosmek-hole-options-section .kosmek-eyebrow { margin-bottom: 12px; }
+.kosmek-hole-options-section .kosmek-heading h2 { max-width: 660px; margin-bottom: 12px; }
+.kosmek-hole-options-section .kosmek-heading p { max-width: 680px; margin-bottom: 0; }
+.kosmek-hole-option { position: relative; display: flex; min-height: 360px; flex-direction: column; align-items: flex-start; overflow: hidden; padding: 0 25px 23px; border-color: var(--gray-200); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.kosmek-hole-option:hover { transform: translateY(-3px); border-color: #9dd7dc; box-shadow: var(--shadow-lg); }
+.kosmek-hole-option-image { display: flex; align-items: center; justify-content: center; width: calc(100% + 50px); height: 168px; margin: 0 -25px 21px; overflow: hidden; background: #f3f7fa; border-bottom: 1px solid var(--gray-200); }
+.kosmek-hole-option-image img { display: block; width: 100%; height: 100%; padding: 14px 24px; object-fit: contain; background: #fff; }
+.kosmek-hole-option-number { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; margin-bottom: 15px; border-radius: 11px; background: #e8f7f8; color: var(--secondary-dark); font-size: .75rem; font-weight: 800; letter-spacing: .04em; }
+.kosmek-hole-option h3 { margin-bottom: 9px; font-size: 1.12rem; line-height: 1.4; }
+.kosmek-hole-option h3 a { color: var(--primary); text-decoration: none; }
+.kosmek-hole-option h3 a:hover { color: var(--secondary-dark); }
+.kosmek-hole-option p { margin-bottom: 20px; color: var(--gray-600); font-size: .88rem; line-height: 1.7; }
+.kosmek-hole-option-link { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; color: var(--secondary-dark); font-size: .84rem; font-weight: 700; text-decoration: none; }
+.kosmek-hole-option-link:hover { color: var(--primary); }
+.kosmek-hole-options-action { margin-top: 24px; }
+@media (max-width: 1000px) {
+    .kosmek-hole-option { min-height: 380px; padding-inline: 20px; }
+    .kosmek-hole-option-image { width: calc(100% + 40px); margin-right: -20px; margin-left: -20px; }
+}
+@media (max-width: 760px) {
+    .kosmek-hole-option { min-height: 0; }
+}
+.kosmek-application-guide {
+    padding: clamp(24px, 3vw, 38px);
+    border-color: #dbe6ef;
+    box-shadow: 0 18px 44px rgba(11, 43, 94, .08);
+}
+.kosmek-application-guide h2 { margin-bottom: 16px; font-size: clamp(1.55rem, 2.5vw, 2rem); line-height: 1.16; }
+.kosmek-application-choice {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr) 18px;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 0;
+    color: var(--primary);
+    border-top: 1px solid var(--gray-200);
+    text-decoration: none;
+}
+.kosmek-application-choice:hover { color: var(--secondary-dark); }
+.kosmek-application-number { color: var(--secondary-dark); font-size: .72rem; font-weight: 800; letter-spacing: .06em; }
+.kosmek-application-choice strong,
+.kosmek-application-choice small { display: block; }
+.kosmek-application-choice strong { font-size: .94rem; line-height: 1.4; }
+.kosmek-application-choice small { margin-top: 3px; color: var(--gray-500); font-size: .81rem; line-height: 1.45; }
+.kosmek-application-choice > i { justify-self: end; color: var(--secondary-dark); font-size: .8rem; }
+.kosmek-application-choice:focus-visible { outline: 3px solid var(--secondary-dark); outline-offset: 3px; border-radius: 4px; }
 .kosmek-component > i { display: inline-flex; justify-content: center; align-items: center; width: 44px; height: 44px; margin-bottom: 20px; color: var(--secondary-dark); background: #eaf7f8; border-radius: 12px; font-size: 1.2rem; }
 .kosmek-component p { font-size: .92rem; line-height: 1.8; }
 .kosmek-component a { font-size: .86rem; font-weight: 700; }
@@ -5036,6 +5106,8 @@ select {
     .kosmek-product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .kosmek-component-grid { gap: 16px; }
     .kosmek-component { padding: 22px; }
+    .kosmek-component-visual { padding: 0 0 22px; }
+    .kosmek-component-visual > :not(.kosmek-component-image) { margin-right: 20px; margin-left: 20px; }
 }
 
 @media (max-width: 760px) {
@@ -5055,13 +5127,15 @@ select {
 @media (max-width: 520px) {
     .kosmek-product-grid { grid-template-columns: minmax(0, 1fr); }
     .kosmek-product-image { height: 225px; }
+    .kosmek-hole-product-image { height: 190px; }
     .kosmek-actions { align-items: flex-start; flex-direction: column; }
     .kosmek-lockup { gap: 14px; }
     .kosmek-family-nav a { padding: 8px 12px; font-size: .79rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .kosmek-product-card { transition: none; }
+    .kosmek-product-card,
+    .kosmek-hole-option { transition: none; }
 }
 
 /* On-site quote dialog */

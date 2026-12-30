@@ -147,6 +147,11 @@
                 return;
             }
             submitted = true;
+            window.gtag?.('event', 'generate_lead', {
+                lead_type: 'kosmek_quote',
+                product_range: form.elements.namedItem('range').value,
+                component: form.elements.namedItem('component').value
+            });
             showStatus('Thank you. Your quote request has been submitted to Smart Flow Engineering.', 'success');
             status.focus();
         } catch (_) {

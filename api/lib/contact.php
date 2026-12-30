@@ -9,6 +9,7 @@ function services(): array
         '' => 'General enquiry',
         'project' => 'Project enquiry',
         'automation' => 'Automation, PLC & Controls',
+        'kosmek' => 'KOSMEK application enquiry',
         'electrical' => 'Electrical & MEICA Installation',
         'drives' => 'Drives & Motor Control',
         'commissioning' => 'Testing & Commissioning',

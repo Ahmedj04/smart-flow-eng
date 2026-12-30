@@ -1,11 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
-        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
-        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml"
-        xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0">
-
+<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0">
     <!-- ==================== MAIN PAGES ==================== -->
     <url>
         <loc>https://smartfloweng.com/</loc>
@@ -18,56 +12,48 @@
             <image:caption>Smart Flow Engineering - Automation, Electrical &amp; Commissioning Specialists</image:caption>
         </image:image>
     </url>
-    
     <url>
         <loc>https://smartfloweng.com/about.html</loc>
         <lastmod>2026-12-11</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
-    
     <url>
         <loc>https://smartfloweng.com/services.html</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
-    
     <url>
         <loc>https://smartfloweng.com/sectors.html</loc>
         <lastmod>2026-12-11</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
-    
     <url>
         <loc>https://smartfloweng.com/who-we-support.html</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/capability-statement.html</loc>
         <lastmod>2026-12-11</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/certifications.html</loc>
         <lastmod>2026-12-11</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/contact.html</loc>
-        <lastmod>2026-12-11</lastmod>
+        <lastmod>2026-12-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <!-- ==================== BLOG & INSIGHTS ==================== -->
     <url>
         <loc>https://smartfloweng.com/blog.html</loc>
@@ -75,91 +61,78 @@
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/blog/machine-installation-electrical-checklist.html</loc>
         <lastmod>2026-12-15</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/blog/packaging-conveyor-retrofit-checklist.html</loc>
         <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/blog/fat-sat-checklists-industrial-automation.html</loc>
         <lastmod>2026-12-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/blog/sourcing-obsolete-automation-parts.html</loc>
         <lastmod>2026-12-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/blog/pumping-station-controls-upgrade.html</loc>
         <lastmod>2026-12-04</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/blog/industrial-automation-support-contract-checklist.html</loc>
         <lastmod>2026-12-04</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/blog/food-and-beverage-automation-solutions.html</loc>
         <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/blog/drive-retrofit-services.html</loc>
         <lastmod>2026-12-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/blog/plc-upgrade-services-modernising-control-systems.html</loc>
         <lastmod>2026-12-15</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/blog/automation-health-check-downtime-obsolescence-uk-manufacturing.html</loc>
         <lastmod>2026-12-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/blog/factory-automation-reliability.html</loc>
         <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/blog/industrial-automation-services-uk.html</loc>
         <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <!-- ==================== SERVICE DETAIL PAGES ==================== -->
     <url>
         <loc>https://smartfloweng.com/automation-control.html</loc>
@@ -167,77 +140,72 @@
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-    
     <url>
         <loc>https://smartfloweng.com/electrical-meica.html</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/oem-machine-installation.html</loc>
         <lastmod>2026-12-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-    
     <url>
         <loc>https://smartfloweng.com/drives-motion.html</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/dc-drive-retrofit.html</loc>
         <lastmod>2026-12-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/vfd-retrofit-services.html</loc>
         <lastmod>2026-12-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-    
     <url>
         <loc>https://smartfloweng.com/testing-commissioning.html</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-    
     <url>
         <loc>https://smartfloweng.com/technical-support.html</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/factory-shutdown-support.html</loc>
         <lastmod>2026-12-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/automation-obsolescence-assessment.html</loc>
         <lastmod>2026-12-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/kosmek-products.html</loc>
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-12-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
+    <url>
+        <loc>https://smartfloweng.com/kosmek-hole-clamps-grippers.html</loc>
+        <lastmod>2026-12-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.75</priority>
+    </url>
     <!-- ==================== SECTOR DETAIL PAGES ==================== -->
     <url>
         <loc>https://smartfloweng.com/manufacturing.html</loc>
@@ -245,33 +213,28 @@
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-    
     <url>
         <loc>https://smartfloweng.com/packaging.html</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-    
     <url>
         <loc>https://smartfloweng.com/food-beverage.html</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-    
     <url>
         <loc>https://smartfloweng.com/water-wastewater.html</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
         <loc>https://smartfloweng.com/data-centres.html</loc>
         <lastmod>2026-12-11</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-
 </urlset>
