@@ -202,13 +202,7 @@ document.addEventListener('DOMContentLoaded', function() {
         '/packaging': '/sectors',
         '/food-beverage': '/sectors',
         '/water-wastewater': '/sectors',
-        '/data-centres': '/sectors',
-        '/blog/automation-health-check-downtime-obsolescence-uk-manufacturing': '/blog',
-        '/blog/industrial-automation-services-uk': '/blog',
-        '/blog/factory-automation-reliability': '/blog',
-        '/blog/plc-upgrade-services-modernising-control-systems': '/blog',
-        '/blog/drive-retrofit-services': '/blog',
-        '/blog/food-and-beverage-automation-solutions': '/blog'
+        '/data-centres': '/sectors'
     };
     const sectionPath = sectionPages[currentPath] || (currentPath.startsWith('/blog') ? '/blog' : currentPath);
     const currentLink = navLinksAll.find(link => {
