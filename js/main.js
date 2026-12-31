@@ -197,11 +197,12 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     const sectionPages = {
-        '/kosmek-products': '/services',
+        '/kosmek-hole-clamps-grippers': '/kosmek-products',
         '/manufacturing': '/sectors',
         '/packaging': '/sectors',
         '/food-beverage': '/sectors',
         '/water-wastewater': '/sectors',
+        '/data-centres': '/sectors',
         '/blog/automation-health-check-downtime-obsolescence-uk-manufacturing': '/blog',
         '/blog/industrial-automation-services-uk': '/blog',
         '/blog/factory-automation-reliability': '/blog',
@@ -220,12 +221,28 @@ document.addEventListener('DOMContentLoaded', function() {
             normalizeNavPath(target.pathname) === sectionPath;
     });
 
-    // A service detail belongs to its dropdown's main navigation section.
+    // Clear active state on button-based dropdown triggers too.
+    document.querySelectorAll('.nav-links .dropdown-trigger').forEach(trigger => {
+        trigger.classList.remove('active');
+        trigger.removeAttribute('aria-current');
+    });
+
+    // A detail page belongs to its dropdown's main navigation section.
     const activeLink = currentLink?.closest('.dropdown')?.querySelector('.dropdown-trigger') || currentLink;
     if (activeLink) {
         activeLink.classList.add('active');
-        const targetPath = normalizeNavPath(new URL(activeLink.getAttribute('href'), window.location.origin + '/').pathname);
-        activeLink.setAttribute('aria-current', targetPath === currentPath ? 'page' : 'location');
+        const activeHref = activeLink.getAttribute('href');
+        if (activeHref) {
+            const targetPath = normalizeNavPath(new URL(activeHref, window.location.origin + '/').pathname);
+            activeLink.setAttribute('aria-current', targetPath === currentPath ? 'page' : 'location');
+        } else {
+            activeLink.setAttribute('aria-current', 'location');
+        }
+    }
+    if (currentLink && currentLink !== activeLink) {
+        currentLink.classList.add('active');
+        const targetPath = normalizeNavPath(new URL(currentLink.getAttribute('href'), window.location.origin + '/').pathname);
+        currentLink.setAttribute('aria-current', targetPath === currentPath ? 'page' : 'location');
     }
      (function() {
     const tooltip = document.getElementById('whatsappTooltip');
