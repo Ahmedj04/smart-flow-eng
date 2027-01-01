@@ -4438,24 +4438,50 @@ select {
 
 .blog-table th,
 .blog-table td {
-    padding: 15px 17px;
+    padding: 18px 20px;
     text-align: left;
     border-bottom: 1px solid var(--gray-200);
     vertical-align: top;
 }
 
-.blog-table th {
+.blog-table thead th {
     background: var(--primary);
     color: #fff;
     font-weight: 700;
+    font-size: 0.92rem;
+    line-height: 1.4;
+    border-bottom: 0;
 }
 
-.blog-table td {
+.blog-table tbody th {
+    background: var(--gray-50);
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.93rem;
+    line-height: 1.5;
+    width: 22%;
+    min-width: 150px;
+    border-right: 1px solid var(--gray-200);
+}
+
+.blog-table tbody td {
     color: var(--gray-600);
-    line-height: 1.6;
+    font-size: 0.93rem;
+    line-height: 1.65;
 }
 
-.blog-table tr:last-child td { border-bottom: 0; }
+.blog-table tbody tr:nth-child(even) td {
+    background: #fcfdff;
+}
+
+.blog-table tbody tr:hover td {
+    background: var(--gray-50);
+}
+
+.blog-table tbody tr:last-child th,
+.blog-table tbody tr:last-child td {
+    border-bottom: 0;
+}
 
 .blog-source-note {
     margin-top: 32px;
