@@ -5,20 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="format-detection" content="telephone=no">
-    <title>FAT and SAT Checklists for Industrial Automation | Smart Flow Engineering</title>
-    <meta name="description" content="Use practical FAT and SAT checklists for industrial automation projects, with a sample test record and sign-off checks for UK engineering teams.">
+    <title>FAT &amp; SAT Checklists + Sample Test Record | Smart Flow</title>
+    <meta name="description" content="Practical FAT and SAT checklists for PLC and industrial automation projects, with sample FAT/SAT test records, handover pack items and sign-off checks.">
     <meta name="author" content="Smart Flow Engineering Ltd">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://smartfloweng.com/blog/fat-sat-checklists-industrial-automation.html">
-    <meta property="og:title" content="FAT and SAT Checklists for Industrial Automation">
-    <meta property="og:description" content="Use practical FAT and SAT checklists for industrial automation projects, with a sample test record and sign-off checks for UK engineering teams.">
+    <meta property="og:title" content="FAT &amp; SAT Checklists + Sample Test Record">
+    <meta property="og:description" content="Practical FAT and SAT checklists for PLC and industrial automation projects, with sample FAT/SAT test records, handover pack items and sign-off checks.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://smartfloweng.com/blog/fat-sat-checklists-industrial-automation.html">
     <meta property="og:site_name" content="Smart Flow Engineering">
     <meta property="og:image" content="https://smartfloweng.com/assets/images/ServicePhotos/testing.avif">
     <meta property="og:image:alt" content="Gloved hands checking wiring inside an industrial control panel">
     <meta property="article:published_time" content="2026-12-07">
-    <meta property="article:modified_time" content="2026-12-07">
+    <meta property="article:modified_time" content="2027-01-01">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="FAT and SAT Checklists for Industrial Automation">
     <meta name="twitter:description" content="Use practical FAT and SAT checklists for industrial automation projects, with a sample test record and sign-off checks for UK engineering teams.">
@@ -39,7 +39,7 @@
   "image": "https://smartfloweng.com/assets/images/ServicePhotos/testing.avif",
   "url": "https://smartfloweng.com/blog/fat-sat-checklists-industrial-automation.html",
   "datePublished": "2026-12-07",
-  "dateModified": "2026-12-07",
+  "dateModified": "2027-01-01",
   "author": {
     "@type": "Organization",
     "name": "Smart Flow Engineering",
@@ -255,7 +255,7 @@
                     <h1 id="article-title">FAT and SAT Checklists for Industrial Automation</h1>
                     <p class="blog-lead">Plan what to prove before dispatch, what to verify on site and what evidence to collect before handing over a control system.</p>
                     <div class="blog-meta">
-                        <span><i class="fas fa-calendar-check" aria-hidden="true"></i> <time datetime="2026-12-07">7 December 2026</time></span>
+                        <span><i class="fas fa-calendar-check" aria-hidden="true"></i> <time datetime="2027-01-01">Updated: 1 January 2027</time></span>
                         <span><i class="fas fa-user" aria-hidden="true"></i> Smart Flow Engineering</span>
                         <span><i class="fas fa-clock" aria-hidden="true"></i> 5 min read</span>
                     </div>
@@ -282,46 +282,59 @@
                         <h2 id="fat-checklist">Factory acceptance test checklist</h2>
                         <p>At the supplier’s premises or test bench, capture the actual build under test and record the limits of any simulation.</p>
                         <ul class="blog-checklist">
-                            <li><strong>Check the build against the drawings.</strong> Match equipment references, module types and labels to the approved documents. Record the PLC program, HMI application, firmware versions and drives or network devices included in the test.</li>
-                            <li><strong>Exercise the control sequences.</strong> Cover the agreed operating modes, permissives, alarms, operator commands and recovery behaviours. Record what happened when a simulated device or interface became unavailable.</li>
-                            <li><strong>Verify HMI and data handling.</strong> Check that displayed values, units, alarm messages and operator controls agree with the specification. Verify any interfaces that can be represented reliably on the bench.</li>
-                            <li><strong>Save the tested configuration.</strong> Retain the approved software and settings backups alongside the signed test sheets. Log defects and the checks that need repeating after a change.</li>
-                            <li><strong>Agree the dispatch decision.</strong> Record whether the build is accepted for dispatch, who approved it and what work must be carried into the SAT.</li>
+                            <li><strong>Check the build against the drawings.</strong> Match equipment references, module types, ferrule labels and panel layout to the approved documents. Record the PLC program, HMI application, firmware versions and drives or network devices included in the test.</li>
+                            <li><strong>Complete pre-power and power-up checks.</strong> Confirm wiring continuity, earth bonding, protective device ratings, power supply voltages and polarity before energising I/O racks and fieldbus switches.</li>
+                            <li><strong>Test I/O simulation and analogue scaling.</strong> Force or simulate representative digital and analogue points to verify engineering units, high/low limits, fault/wire-break handling and PLC-to-HMI tag mapping.</li>
+                            <li><strong>Exercise the control sequences.</strong> Cover the agreed operating modes, permissives, alarms, operator commands and recovery behaviours. Record what happened when a simulated device or network link became unavailable.</li>
+                            <li><strong>Verify HMI, alarms and data handling.</strong> Check that displayed values, units, alarm text and priorities, interlock messages and user access levels agree with the specification. Verify any historian, recipe or SCADA interfaces that can be represented reliably on the bench.</li>
+                            <li><strong>Check safety circuit logic where in scope.</strong> Exercise simulated E-stop, guard interlock and safe-torque-off inputs under the agreed test plan, logging any checks that must be proven live with site hardware.</li>
+                            <li><strong>Grade punch-list items before dispatch.</strong> Classify each open fault by impact (for example, dispatch blocker vs carry-over to SAT), assign an owner and record which checks need repeating after a fix.</li>
+                            <li><strong>Save the tested configuration and dispatch decision.</strong> Retain the approved software and parameter backups alongside the signed test sheets. Record whether the build is accepted for dispatch, who approved it and what work carries into SAT.</li>
                         </ul>
 
                         <h2 id="sat-checklist">Site acceptance test checklist</h2>
                         <p>On site, start from the configuration accepted at FAT. Record any changes made since dispatch and agree which affected tests need to be repeated.</p>
                         <ul class="blog-checklist">
-                            <li><strong>Confirm site readiness.</strong> Check that the installation, applicable inspections, permits, isolations, method statement and witness arrangements are in place before the relevant stage of testing.</li>
-                            <li><strong>Prove signals end to end.</strong> Use the agreed point list to verify field instruments and devices through the PLC, HMI and any remote monitoring or SCADA system. Capture evidence of the checks performed and any outstanding points.</li>
-                            <li><strong>Verify site interfaces and operating modes.</strong> Check the agreed local and remote modes with the actual connected equipment. Include alarm routing, communication failure and recovery scenarios specified in the site test plan.</li>
-                            <li><strong>Confirm safety evidence and release conditions.</strong> Check that the responsible team has completed the required safety validation under the approved procedure. Record any restrictions, owners and retest dates before authorising the next stage.</li>
-                            <li><strong>Capture the final site baseline.</strong> Include approved as-built drawings, software and parameter backups, test results, operator instructions and the record of who accepted the system.</li>
+                            <li><strong>Confirm site readiness.</strong> Check that the installation, applicable electrical inspections, permits, isolations, method statement and witness arrangements are in place before the relevant stage of testing.</li>
+                            <li><strong>Verify power, earthing and panel condition.</strong> Confirm supply voltage, phase rotation, protective settings, terminal tightness and panel cooling after transport and site installation.</li>
+                            <li><strong>Prove signals end to end.</strong> Use the agreed I/O list to verify field instruments, sensors and actuators through the PLC, HMI and any remote monitoring or SCADA system. Record loop checks, scaling adjustments and open defects.</li>
+                            <li><strong>Check drives, motors and mechanical direction.</strong> Verify motor rotation, ramp/stop profiles, speed feedback, braking behaviour and fault feedback against the agreed operating limits before full-load trials.</li>
+                            <li><strong>Verify site interfaces and operating modes.</strong> Check the agreed local and remote modes with the actual connected equipment. Include upstream/downstream handshakes, alarm routing, communication failure and recovery scenarios specified in the site test plan.</li>
+                            <li><strong>Confirm safety validation and release conditions.</strong> Check that the responsible team has completed the required safety validation under the approved procedure. Record any restrictions, owners and retest dates before authorising the next stage.</li>
+                            <li><strong>Run agreed witness trials.</strong> Demonstrate normal running, fault recovery and controlled shutdown with operators and maintenance present where required by the test plan.</li>
+                            <li><strong>Capture the final site baseline.</strong> Include approved as-built drawings, software and drive parameter backups, signed test sheets, operator instructions and the record of who accepted the system.</li>
                         </ul>
-                        <p>For project support from testing through start-up and handover, see our <a href="../testing-commissioning.html">testing and commissioning services</a>.</p>
+                        <p>Need extra site capacity to run I/O checks, witness testing or structured handover? See our <a href="../testing-commissioning.html">testing and commissioning services</a> or <a href="../factory-shutdown-support.html">factory shutdown engineering support</a> for planned outages.</p>
 
-                        <h2 id="test-record">Sample FAT or SAT test record</h2>
-                        <p>Give each check a stable ID and record the revision of the test plan. The example below uses a fictional controls project to illustrate the level of detail.</p>
+                        <h2 id="test-record">Sample FAT and SAT test records</h2>
+                        <p>Give each check a stable ID and record the revision of the test plan. The fictional examples below illustrate the level of detail for both factory and site acceptance records.</p>
                         <div class="blog-table-wrap" role="region" aria-labelledby="test-record" tabindex="0">
                             <table class="blog-table">
                                 <thead>
                                     <tr>
                                         <th scope="col">Field</th>
-                                        <th scope="col">Example entry</th>
+                                        <th scope="col">FAT example</th>
+                                        <th scope="col">SAT example</th>
                                     </tr>
                                 </thead>
                                 <tbody>
-                                    <tr><th scope="row">Test and requirement</th><td>FAT-012, functional specification §4.3 rev C</td></tr>
-                                    <tr><th scope="row">Acceptance criterion</th><td>On the bench simulator, loss of the tank level signal displays “Tank level signal unavailable” as a high-priority alarm on the operator HMI.</td></tr>
-                                    <tr><th scope="row">Observed result and evidence</th><td>The correct message appeared at medium priority. Evidence file FAT-012-01 records the alarm list entry.</td></tr>
-                                    <tr><th scope="row">Outcome and witness</th><td>Fail. Test lead and client witness recorded on the signed test sheet.</td></tr>
-                                    <tr><th scope="row">Action and retest</th><td>Controls engineer to correct the priority and repeat FAT-012 before dispatch. Verify alarm receipt at the control room during SAT.</td></tr>
+                                    <tr><th scope="row">Test and requirement</th><td>FAT-012, functional specification §4.3 rev C</td><td>SAT-007, interface schedule §2.1 rev B</td></tr>
+                                    <tr><th scope="row">Acceptance criterion</th><td>On the bench simulator, loss of the tank level signal displays “Tank level signal unavailable” as a high-priority alarm on the operator HMI.</td><td>Opening the upstream conveyor E-stop stops the infeed drive within the agreed stop category and displays the fault on both the local HMI and line SCADA.</td></tr>
+                                    <tr><th scope="row">Observed result and evidence</th><td>The correct message appeared at medium priority. Evidence file FAT-012-01 records the alarm list entry.</td><td>Infeed drive stopped and local HMI displayed the fault; SCADA tag did not update within the agreed timeout. Screenshot SAT-007-01 attached.</td></tr>
+                                    <tr><th scope="row">Outcome and witness</th><td>Fail. Test lead and client witness recorded on the signed test sheet.</td><td>Fail (open punch-list item). Controls engineer and site representative signed.</td></tr>
+                                    <tr><th scope="row">Action and retest</th><td>Controls engineer to correct the priority and repeat FAT-012 before dispatch. Verify alarm receipt at the control room during SAT.</td><td>Integrators to verify SCADA polling/mapping, retest SAT-007 before production release and attach the updated log.</td></tr>
                                 </tbody>
                             </table>
                         </div>
 
                         <h2 id="handover">Sign-off and handover</h2>
                         <p>Keep the test record open for every failure or deferred check. Assign each action an owner and a due date, and attach the retest result before closing it. At handover, the asset owner should be able to match the installed configuration to the test evidence and see which items, if any, were formally deferred. Use the agreed commissioning and release procedure to record who authorises putting the system into service.</p>
+                        <ul class="blog-checklist">
+                            <li><strong>Signed FAT/SAT sheets</strong> with witness names, dates and closed retest evidence.</li>
+                            <li><strong>Software and drive backups</strong> matching the exact revisions running on site.</li>
+                            <li><strong>As-built electrical drawings and I/O lists</strong> reflecting every site modification.</li>
+                            <li><strong>Open punch list</strong> with agreed severity, named owners and target close-out dates.</li>
+                        </ul>
 
                         <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
                         <div class="faq-accordion" style="margin: 24px 0;">
