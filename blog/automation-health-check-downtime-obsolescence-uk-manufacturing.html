@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="format-detection" content="telephone=no">
     <title>How to Assess Automation Obsolescence Risk | Smart Flow</title>
-    <meta name="description" content="A guide to reviewing PLCs, HMIs, drives, spares and backups, with an example automation obsolescence risk register for manufacturing teams.">
+    <meta name="description" content="A practical automation health check guide to reviewing PLCs, HMIs, drives, spares and backups, with an example obsolescence risk register for UK plants.">
     <meta name="author" content="Smart Flow Engineering Ltd">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://smartfloweng.com/blog/automation-health-check-downtime-obsolescence-uk-manufacturing.html">
     <meta property="og:title" content="How to Assess Automation Obsolescence Risk | Smart Flow">
-    <meta property="og:description" content="A guide to reviewing PLCs, HMIs, drives, spares and backups, with an example automation obsolescence risk register for manufacturing teams.">
+    <meta property="og:description" content="A practical automation health check guide to reviewing PLCs, HMIs, drives, spares and backups, with an example obsolescence risk register for UK plants.">
     <meta property="og:type" content="article">
-    <meta property="article:modified_time" content="2026-12-25">
+    <meta property="article:modified_time" content="2027-01-02">
     <meta property="og:image" content="https://smartfloweng.com/assets/images/Blog/automation-health-check-uk-manufacturing.png">
     <meta property="og:image:alt" content="Engineers inspecting an industrial control cabinet with a thermal imaging camera">
     <meta property="og:url" content="https://smartfloweng.com/blog/automation-health-check-downtime-obsolescence-uk-manufacturing.html">
@@ -30,9 +30,9 @@
   "@type": "BlogPosting",
   "headline": "How to Assess Automation Obsolescence Risk in Manufacturing",
   "image": "https://smartfloweng.com/assets/images/Blog/automation-health-check-uk-manufacturing.png",
-  "description": "A guide to reviewing PLCs, HMIs, drives, spares and backups, with an example automation obsolescence risk register for manufacturing teams.",
+  "description": "A practical automation health check guide to reviewing PLCs, HMIs, drives, spares and backups, with an example obsolescence risk register for UK plants.",
   "datePublished": "2026-10-05",
-  "dateModified": "2026-12-25",
+  "dateModified": "2027-01-02",
   "author": {
     "@type": "Organization",
     "name": "Smart Flow Engineering",
@@ -225,7 +225,7 @@
                     <h1>How to Assess Automation Obsolescence Risk in Manufacturing</h1>
                     <p class="blog-lead">A practical guide to evaluating at-risk control systems, obsolete drive hardware, and spares availability before component failures halt production.</p>
                     <div class="blog-meta">
-                        <span><i class="fas fa-calendar-check" aria-hidden="true"></i> <time datetime="2026-12-25">Updated: 25 December 2026</time></span>
+                        <span><i class="fas fa-calendar-check" aria-hidden="true"></i> <time datetime="2027-01-02">Updated: 2 January 2027</time></span>
                         <span><i class="fas fa-user"></i> Smart Flow Engineering</span>
                         <span><i class="fas fa-clock"></i> 9 min read</span>
                     </div>
@@ -375,6 +375,15 @@
                         <p>Give each action an owner and review date. For recurring inspections, backups and fault tracking, use the <a href="factory-automation-reliability.html#preventive-maintenance-checklist">preventive maintenance checklist</a>.</p>
                         <p>If the audit identifies a part you need to buy, use our guide to <a href="sourcing-obsolete-automation-parts.html">sourcing obsolete PLCs, HMIs and drives</a> to check compatibility, compare quotes and verify the delivered unit.</p>
 
+                        <h2>How engineers inspect a legacy control system</h2>
+                        <p>When reviewing an older production line, engineers work through four practical checks before recommending any spare purchase or upgrade:</p>
+                        <ol>
+                            <li><strong>Capture exact hardware details:</strong> photograph nameplates and option cards for each PLC rack, I/O module, HMI and drive—full part numbers, suffixes and firmware revisions determine whether a drop-in spare actually exists.</li>
+                            <li><strong>Check manufacturer lifecycle status:</strong> compare each catalogue number against current OEM lifecycle notices (active, mature, discontinued or end-of-support) and note whether an official migration path exists.</li>
+                            <li><strong>Verify backups and software access:</strong> confirm whether current PLC programs, HMI project files and drive parameter sets exist, which engineering software version and licence are needed to open them, and whether passwords are held by the site.</li>
+                            <li><strong>Assess condition, spares and impact:</strong> combine panel condition (heat, dust, ageing fans or cabling) with verified spares stock and production impact so the highest-risk assets are addressed first.</li>
+                        </ol>
+
                         <h2>What should a manufacturing automation health check include?</h2>
                         <p>Adapt the scope to the plant and its critical processes. A typical automation health check covers:</p>
 
@@ -425,6 +434,50 @@
                         <p>Our approach is focused on practical engineering service delivery: identify the risk, prioritise the work, maintain what can be maintained, upgrade what needs upgrading, and integrate and commission the resulting solution.</p>
 
                         <p>If you are concerned about ageing PLCs, obsolete drives, recurring automation faults or the reliability of critical production equipment, an <strong>Industrial Automation Health Check</strong> can provide a structured starting point.</p>
+
+                        <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+                        <div class="faq-accordion" style="margin: 24px 0;">
+                            <div class="faq-item">
+                                <details>
+                                    <summary>How do you check whether a PLC, HMI or drive is obsolete?</summary>
+                                    <div class="faq-content">
+                                        <p>Start with the full catalogue number and hardware revision from the unit's nameplate, then check the OEM's official product lifecycle notice. A product family may still be sold while specific modules, firmware versions or option cards are discontinued.</p>
+                                    </div>
+                                </details>
+                            </div>
+                            <div class="faq-item">
+                                <details>
+                                    <summary>What is the difference between an automation health check and preventive maintenance?</summary>
+                                    <div class="faq-content">
+                                        <p>Preventive maintenance keeps current equipment running through routine inspections, cleaning and checks. An automation health check looks further ahead at lifecycle status, spares availability, backup recoverability and upgrade risk.</p>
+                                    </div>
+                                </details>
+                            </div>
+                            <div class="faq-item">
+                                <details>
+                                    <summary>How should manufacturers prioritise obsolescence risk?</summary>
+                                    <div class="faq-content">
+                                        <p>Rank assets by combining production impact (how long a failure would stop the line), OEM support status, verified spares stock and whether a restorable software backup exists. An unbacked-up, single-point-of-failure controller usually ranks higher than a non-critical spare asset.</p>
+                                    </div>
+                                </details>
+                            </div>
+                            <div class="faq-item">
+                                <details>
+                                    <summary>Does finding an obsolete component mean it must be replaced immediately?</summary>
+                                    <div class="faq-content">
+                                        <p>No. Many legacy systems keep running reliably once critical spares, verified backups and a realistic recovery plan are in place. Replacement is usually prioritised where spares are unobtainable, software is unsupported or faults are increasing.</p>
+                                    </div>
+                                </details>
+                            </div>
+                            <div class="faq-item">
+                                <details>
+                                    <summary>What should we do if PLC backups or drawings are missing?</summary>
+                                    <div class="faq-content">
+                                        <p>Treat missing backups or passwords as a high-priority recovery risk. Capture readable uploads where safe and permitted, document the existing wiring and I/O layout, and store versioned offline copies away from the production line.</p>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
 
                         <div class="blog-cta">
                             <h2>Ready to Review Your Plant’s Obsolescence Risk?</h2>
