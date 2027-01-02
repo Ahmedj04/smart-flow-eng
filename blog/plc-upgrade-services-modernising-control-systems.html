@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="format-detection" content="telephone=no">
-    <title>Legacy PLC Migration Guide: Planning, Testing &amp; Commissioning | Smart Flow</title>
+    <title>Legacy PLC Migration Guide: S5, S7-300, SLC 500 | Smart Flow</title>
     <meta name="description" content="Compare migration paths for Siemens S5 and S7-300 and Allen-Bradley SLC 500 and PLC-5. Plan a UK PLC upgrade, from assessment to commissioning.">
-    <meta name="keywords" content="PLC upgrade services, industrial control systems, PLC migration, obsolete PLC replacement, brownfield automation retrofit, Siemens S7-1500 upgrade, Rockwell ControlLogix migration, manufacturing downtime reduction">
+    <meta name="keywords" content="legacy PLC migration guide, industrial control systems, PLC migration, obsolete PLC replacement, brownfield automation retrofit, Siemens S7-1500 upgrade, Rockwell ControlLogix migration, manufacturing downtime reduction">
     <meta name="author" content="Smart Flow Engineering Ltd">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://smartfloweng.com/blog/plc-upgrade-services-modernising-control-systems.html">
-    <meta property="og:title" content="Legacy PLC Migration Guide: Planning, Testing &amp; Commissioning">
+    <meta property="og:title" content="Legacy PLC Migration Guide: S5, S7-300, SLC 500 | Smart Flow">
     <meta property="og:description" content="Compare migration paths for Siemens S5 and S7-300 and Allen-Bradley SLC 500 and PLC-5. Plan a UK PLC upgrade, from assessment to commissioning.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://smartfloweng.com/blog/plc-upgrade-services-modernising-control-systems.html">
@@ -18,9 +18,9 @@
     <meta property="og:image:alt" content="PLC upgrade and industrial automation control panel wiring">
     <meta property="og:site_name" content="Smart Flow Engineering">
     <meta property="article:published_time" content="2026-11-10">
-    <meta property="article:modified_time" content="2026-12-15">
+    <meta property="article:modified_time" content="2027-01-02">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Legacy PLC Migration Guide: Planning, Testing &amp; Commissioning">
+    <meta name="twitter:title" content="Legacy PLC Migration Guide: S5, S7-300, SLC 500 | Smart Flow">
     <meta name="twitter:description" content="Compare migration paths for Siemens S5 and S7-300 and Allen-Bradley SLC 500 and PLC-5. Plan a UK PLC upgrade, from assessment to commissioning.">
     <meta name="twitter:image" content="https://smartfloweng.com/assets/images/Blog/plc-upgrade-services-modernising-control-systems.avif">
     <link rel="icon" type="image/x-icon" href="../assets/images/Logo/logo.png">
@@ -38,7 +38,7 @@
   "url": "https://smartfloweng.com/blog/plc-upgrade-services-modernising-control-systems.html",
   "image": "https://smartfloweng.com/assets/images/Blog/plc-upgrade-services-modernising-control-systems.avif",
   "datePublished": "2026-11-10",
-  "dateModified": "2026-12-15",
+  "dateModified": "2027-01-02",
   "author": {
     "@type": "Organization",
     "name": "Smart Flow Engineering",
@@ -257,7 +257,7 @@
                     <h1>Legacy PLC Migration Guide: Planning, Testing &amp; Commissioning</h1>
                     <p class="blog-lead">A strategic engineering pathway to modernise legacy operational technology (OT), improve diagnostic visibility, and eliminate single points of failure without committing to full production line replacements.</p>
                     <div class="blog-meta">
-                        <span><i class="fas fa-calendar-check" aria-hidden="true"></i> <time datetime="2026-12-15">Updated: 15 December 2026</time></span>
+                        <span><i class="fas fa-calendar-check" aria-hidden="true"></i> <time datetime="2027-01-02">Updated: 2 January 2027</time></span>
                         <span><i class="fas fa-user"></i> Smart Flow Engineering</span>
                         <span><i class="fas fa-clock"></i> 8 min read</span>
                     </div>
@@ -373,6 +373,13 @@
                             <li><strong>Acceptance criteria:</strong> Document what factory and site tests must demonstrate, who signs them off, and which unresolved issues prevent handover.</li>
                             <li><strong>Cutover and rollback:</strong> Agree the outage window, the decision point for stopping the cutover, the person authorised to make that call and how the site can recover if acceptance criteria are missed.</li>
                         </ul>
+                        <h3>Common legacy migration gotchas</h3>
+                        <ul>
+                            <li><strong>Legacy fieldbus bridges:</strong> Profibus DP, DH+, Remote I/O or DeviceNet devices often remain on the machine and may require gateways or phased replacement.</li>
+                            <li><strong>I/O voltage and rack sizing:</strong> Older 110V/230V AC I/O, terminal block layouts and deeper racks do not always map directly into modern PLC chassis.</li>
+                            <li><strong>Missing comments or protected blocks:</strong> Uploaded code from legacy CPUs can lack tag names, comments or source passwords—allow time to reverse-engineer and document critical sequences before cutover.</li>
+                            <li><strong>Time-boxed rollback point:</strong> Set a firm cut-off during the shutdown so the site can revert to the original controller cleanly if a critical interface fails to prove out.</li>
+                        </ul>
 
                         <h2 id="sector-specific-benefits">Sector-Specific Benefits of Control Modernisation</h2>
                         <p>PLC upgrades provide measurable performance advantages across distinct manufacturing and process environments:</p>
@@ -389,8 +396,8 @@
 
                         <h2 id="frequently-asked-questions">Frequently Asked Questions (FAQs)</h2>
 
-                        <h3 id="faq-what-are-plc-upgrade-services">What are PLC upgrade services?</h3>
-                        <p>PLC upgrade services encompass the complete engineering process of replacing ageing, obsolete, or unsupported programmable logic controllers with modern, supported automation platforms. This includes risk assessment, control panel wiring, code translation, industrial network modernization, and on-site commissioning.</p>
+                        <h3 id="faq-what-is-a-legacy-plc-migration">What is involved in a legacy PLC migration?</h3>
+                        <p>A legacy PLC migration involves replacing an ageing, obsolete or unsupported programmable logic controller with a modern, supported platform while retaining suitable field equipment. Typical stages include risk assessment, control panel wiring, logic conversion, industrial network updates and on-site commissioning.</p>
 
                         <h3 id="faq-upgrade-without-changing-field-assets">Can a PLC be upgraded without changing field instruments and motors?</h3>
                         <p>Yes. Brownfield automation engineering isolates the control layer from the field assets. By deploying compatible interface modules or remote I/O adapters, modern PLCs communicate directly with existing field wiring, sensors, and motor control panels, saving substantial capital investment.</p>
